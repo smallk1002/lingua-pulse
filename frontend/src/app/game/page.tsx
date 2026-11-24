@@ -13,7 +13,7 @@ import { reportSession } from "@/lib/api";
 import { useKeyboard } from "@/hooks/useKeyboard";
 import { usePlayTipSound } from "@/hooks/useTypingSound";
 import { useQuery } from "@tanstack/react-query";
-import { getCourse, getTtsUrl, preloadTts, completeCourse, saveProgress } from "@/lib/api";
+import { getCourse, getCoursePack, getTtsUrl, preloadTts, completeCourse, saveProgress } from "@/lib/api";
 import { QuestionInput } from "@/components/QuestionInput";
 import ComboPop from "@/components/ComboPop";
 import type { GameMode, Difficulty } from "@/lib/types";
@@ -68,9 +68,14 @@ function GamePage() {
 
   const [pausedOverlay, setPausedOverlay] = useState(false);
 
-  // 结算提交防重
-  const [nextCourseId, setNextCourseId] = useState<string | null>(null);
-  const [nextCourseTitle, setNextCourseTitle] = useState<string | null>(null);
+  // 「下一课」按所属课时保存：换课时旧值自然失效，不用在 effect 里清空
+  const [nextCourse, setNextCourse] = useState<{
+    forCourseId: string;
+    id: string;
+    title: string | null;
+  } | null>(null);
+  const nextCourseId = nextCourse?.forCourseId === courseId ? nextCourse.id : null;
+  const nextCourseTitle = nextCourse?.forCourseId === courseId ? nextCourse.title : null;
   const lastReportedElapsedRef = useRef(0);
   const prevStatusRef = useRef(status);
   // 游客模式：答题计数 + 注册提示
@@ -178,13 +183,16 @@ function GamePage() {
   // Guests 可以直接玩，无需登录
 
   // Load course data（游客也可加载）
+  // refetchOnWindowFocus 必须关掉：切回窗口触发的 refetch 会换掉 data 引用，
+  // 让下面的 init effect 把进行中的会话（含结算态）重置回服务器进度。
   const { data: courseData, isLoading: courseLoading, error } = useQuery({
     queryKey: ["course", coursePackId, courseId],
     queryFn: () => getCourse(coursePackId, courseId),
     enabled: !!courseId,
+    refetchOnWindowFocus: false,
   });
 
-  // Init game when course loaded
+  // Init game when course loaded（按课程 id 触发，不按 data 引用）
   useEffect(() => {
     if (courseData) {
       const initMode = urlMode ?? mode;
@@ -192,7 +200,8 @@ function GamePage() {
       initGame(courseData, coursePackId, initMode, initDifficulty);
       if (urlMode) setMode(urlMode);
     }
-  }, [courseData]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [courseData?.id]);
 
   // Auto-start game
   useEffect(() => {
@@ -359,6 +368,7 @@ function GamePage() {
   }, []);
 
   // Submit results when course complete
+  // 结算提交防重
   const submittedRef = useRef(false);
   const handleComplete = useCallback(async () => {
     if (submittedRef.current) return;
@@ -371,8 +381,11 @@ function GamePage() {
           xpEarned: (useGameStore.getState().xpEarned || 0) + (res.xp_awarded || 0),
         });
         if (res.next_course_id) {
-          setNextCourseId(res.next_course_id);
-          setNextCourseTitle(res.next_course_title ?? null);
+          setNextCourse({
+            forCourseId: courseId,
+            id: res.next_course_id,
+            title: res.next_course_title ?? null,
+          });
         }
       } catch { /* ignore */ }
     }
@@ -383,6 +396,37 @@ function GamePage() {
       handleComplete();
     }
   }, [status]);
+
+  // /game 只变 courseId 时组件不会重挂载，submittedRef 若不复位，从第二课起
+  // handleComplete 直接被抑制，本课的 next_course_id 永远拿不到。
+  useEffect(() => {
+    submittedRef.current = false;
+  }, [courseId]);
+
+  // 兜底：游客模式不会上报完成、上报也可能失败，此时按包内 order 推下一课
+  const { data: packData } = useQuery({
+    queryKey: ["coursePack", coursePackId],
+    queryFn: () => getCoursePack(coursePackId),
+    enabled: status === "completed" && !nextCourseId && !!coursePackId,
+  });
+  const fallbackNext = packData?.courses?.find(
+    (c) => c.order === (courseData?.order ?? 0) + 1
+  );
+  const resolvedNextId = nextCourseId ?? fallbackNext?.id ?? null;
+  const resolvedNextTitle = nextCourseTitle ?? fallbackNext?.title ?? null;
+
+  // 结算页全程键盘驱动，空格/回车等价于点「下一课」
+  useEffect(() => {
+    if (status !== "completed" || !resolvedNextId) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === " " || e.key === "Enter") {
+        e.preventDefault();
+        router.push(`/game?coursePackId=${coursePackId}&courseId=${resolvedNextId}`);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [status, resolvedNextId, coursePackId, router]);
 
   // Loading state
   if (courseLoading) {
@@ -465,13 +509,13 @@ function GamePage() {
         </div>
 
         <div className="flex gap-3 justify-center flex-wrap">
-          {nextCourseId && (
+          {resolvedNextId && (
             <Link
-              href={`/game?coursePackId=${coursePackId}&courseId=${nextCourseId}`}
+              href={`/game?coursePackId=${coursePackId}&courseId=${resolvedNextId}`}
               className="px-8 py-3 bg-fuchsia-600 text-white rounded-xl font-semibold
                          hover:bg-fuchsia-700 transition-colors shadow-lg"
             >
-              ▶ 下一课{nextCourseTitle ? `：${nextCourseTitle}` : ""}
+              ▶ 下一课{resolvedNextTitle ? `：${resolvedNextTitle}` : ""}
             </Link>
           )}
           <button
@@ -492,6 +536,10 @@ function GamePage() {
             返回课程列表
           </Link>
         </div>
+
+        {resolvedNextId && (
+          <p className="mt-6 text-xs text-gray-400">下一课: 空格 / 回车</p>
+        )}
       </div>
     );
   }
