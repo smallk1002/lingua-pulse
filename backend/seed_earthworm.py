@@ -17,6 +17,8 @@
 用法：
   uv run python seed_earthworm.py                 → 导入全部课程包
   uv run python seed_earthworm.py shanghai_ou     → 只导入指定课程包
+  uv run python seed_earthworm.py shanghai_ou --append
+      → 增量模式：只新增缺失的课时，不清空已有课程和用户进度
 """
 
 import asyncio
@@ -73,8 +75,26 @@ COURSE_PACKS = [
     {
         "dir": "shanghai_ou",
         "title": "上海开放大学学位英语考试词汇",
-        "description": "上海开放大学学士学位英语统一考试词汇表，约 3700 核心词汇，30 课系统掌握。",
+        "description": "上海开放大学学士学位英语统一考试词汇表，约 3900 核心词汇，31 课系统掌握（第 31 课为词汇表补遗）。",
         "difficulty": "intermediate",
+    },
+    {
+        "dir": "shanghai_ou_sample",
+        "title": "上海开放大学学位英语·样卷精练",
+        "description": "考试指南官方样卷全卷精练：交际用语、词汇语法、阅读理解、选词填空、英译汉、写作范文，共 75 句。",
+        "difficulty": "intermediate",
+        "course_titles": {1: "交际用语", 2: "词汇语法", 3: "阅读理解", 4: "选词填空", 5: "英译汉", 6: "写作范文"},
+    },
+    {
+        "dir": "shanghai_ou_mock",
+        "title": "上海开放大学学位英语·模拟卷精练",
+        "description": "15 套模拟卷精练：交际用语、词汇语法、英译汉，共 627 句。原卷无官方答案，答案与译文由 AI 作答，仅供练习参考；个别题目因原卷缺页或扫描不清未收录。",
+        "difficulty": "intermediate",
+        "course_titles": {
+            1: "模拟卷一", 2: "模拟卷二", 3: "模拟卷三", 4: "模拟卷四", 5: "模拟卷五",
+            6: "模拟卷六", 7: "模拟卷七", 8: "模拟卷八", 9: "模拟卷九", 10: "模拟卷十",
+            11: "模拟卷十一", 12: "模拟卷十二", 13: "模拟卷十三", 14: "模拟卷十四", 15: "模拟卷十五",
+        },
     },
 ]
 
@@ -97,8 +117,8 @@ def convert_chinese_number(num: int) -> str:
     return f"第{num}课"
 
 
-async def seed_course_pack(pack_config: dict) -> tuple[int, int]:
-    """导入一个课程包的所有课程"""
+async def seed_course_pack(pack_config: dict, append: bool = False) -> tuple[int, int]:
+    """导入一个课程包的所有课程（append=True 时只新增缺失课时，不删旧数据）"""
     dir_path = os.path.join(BASE_DIR, pack_config["dir"])
     if not os.path.isdir(dir_path):
         print(f"  ⚠ 目录不存在: {dir_path}")
@@ -115,6 +135,7 @@ async def seed_course_pack(pack_config: dict) -> tuple[int, int]:
         return 0, 0
 
     pack_id: str
+    existing_titles: set[str] = set()
     async with async_session() as session:
         # 检查是否已有同名课程包
         result = await session.execute(
@@ -123,12 +144,22 @@ async def seed_course_pack(pack_config: dict) -> tuple[int, int]:
         existing = result.scalar_one_or_none()
         if existing:
             pack_id = existing.id
-            # 清空旧数据
-            subq = select(Course.id).where(Course.course_pack_id == pack_id)
-            await session.execute(sa_delete(Statement).where(Statement.course_id.in_(subq)))
-            await session.execute(sa_delete(Course).where(Course.course_pack_id == pack_id))
-            await session.commit()
-            print(f"  🔄 已存在，清空旧数据")
+            if append:
+                if existing.description != pack_config["description"]:
+                    existing.description = pack_config["description"]
+                    await session.commit()
+                titles = await session.execute(
+                    select(Course.title).where(Course.course_pack_id == pack_id)
+                )
+                existing_titles = {t for (t,) in titles}
+                print(f"  ➕ 已存在，增量模式（现有 {len(existing_titles)} 课）")
+            else:
+                # 清空旧数据
+                subq = select(Course.id).where(Course.course_pack_id == pack_id)
+                await session.execute(sa_delete(Statement).where(Statement.course_id.in_(subq)))
+                await session.execute(sa_delete(Course).where(Course.course_pack_id == pack_id))
+                await session.commit()
+                print(f"  🔄 已存在，清空旧数据")
         else:
             pack_id = str(uuid.uuid4())
             session.add(CoursePack(
@@ -153,7 +184,11 @@ async def seed_course_pack(pack_config: dict) -> tuple[int, int]:
             continue
 
         course_num = int(filename.replace(".json", ""))
-        course_title = convert_chinese_number(course_num)
+        course_title = pack_config.get("course_titles", {}).get(course_num) or convert_chinese_number(course_num)
+
+        if append and course_title in existing_titles:
+            print(f"  ⏭ {course_title}（{filename}）已存在，跳过")
+            continue
 
         async with async_session() as session:
             course_id = str(uuid.uuid4())
@@ -192,8 +227,10 @@ async def seed_course_pack(pack_config: dict) -> tuple[int, int]:
 async def main():
     # 指定课程包目录名可只导入部分课程。重导入会重建 statement 行，
     # review_items / user_mastered_elements 对 statements 是 ON DELETE CASCADE，
-    # 全量重跑会清掉这些课程包下所有用户的学习进度。
-    targets = sys.argv[1:]
+    # 全量重跑会清掉这些课程包下所有用户的学习进度；线上追加课时用 --append。
+    argv = sys.argv[1:]
+    append = "--append" in argv
+    targets = [a for a in argv if a != "--append"]
     packs = [p for p in COURSE_PACKS if not targets or p["dir"] in targets]
     if not packs:
         print(f"未匹配到课程包：{targets}，可选：{[p['dir'] for p in COURSE_PACKS]}")
@@ -209,7 +246,7 @@ async def main():
 
     for pack in packs:
         print(f"📦 {pack['title']}")
-        nc, ns = await seed_course_pack(pack)
+        nc, ns = await seed_course_pack(pack, append=append)
         print(f"  ✅ {nc} 课, {ns} 句\n")
         grand_courses += nc
         grand_statements += ns
