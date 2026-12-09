@@ -295,11 +295,7 @@ export function QuestionInput() {
                   english={statement.english}
                   soundmark={statement.soundmark}
                   chinese={statement.chinese}
-                  grammar={
-                    statement.grammar as
-                      | Array<{ tag?: string; text?: string; role?: string }>
-                      | null
-                  }
+                  grammar={statement.grammar}
                 />
               </div>
             )}

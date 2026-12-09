@@ -2,661 +2,1885 @@
   {
     "chinese": "中午",
     "english": "noon",
-    "soundmark": "/nuːn/"
+    "soundmark": "/nuːn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：正午；中午；全盛期"
+      }
+    ]
   },
   {
     "chinese": "也不",
     "english": "nor",
-    "soundmark": "/nɔː/"
+    "soundmark": "/nɔː/",
+    "grammar": [
+      {
+        "label": "conj",
+        "text": "conj：也不；也没有"
+      }
+    ]
   },
   {
     "chinese": "正常的",
     "english": "normal",
-    "soundmark": "/nɔːml/"
+    "soundmark": "/nɔːml/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：常态；标准；正常；普通"
+      },
+      {
+        "label": "adj",
+        "text": "adj：正常的；正规的；标准的；师范的；正态的"
+      }
+    ]
   },
   {
     "chinese": "通常",
     "english": "normally",
-    "soundmark": "/ˈnɔːməli/"
+    "soundmark": "/ˈnɔːməli/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：正规地；合规则；正常地"
+      }
+    ]
   },
   {
     "chinese": "北",
     "english": "north",
-    "soundmark": "/nɔːθ/"
+    "soundmark": "/nɔːθ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：北方；北"
+      },
+      {
+        "label": "adj",
+        "text": "adj：北的；北方的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：向北方；在北方"
+      }
+    ]
   },
   {
     "chinese": "北方的",
     "english": "northern",
-    "soundmark": "/ˈnɔːðən/"
+    "soundmark": "/ˈnɔːðən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：北方人"
+      },
+      {
+        "label": "adj",
+        "text": "adj：北方的；向北的；自北方来的"
+      }
+    ]
   },
   {
     "chinese": "鼻子",
     "english": "nose",
-    "soundmark": "/nəʊz/"
+    "soundmark": "/nəʊz/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：鼻子；突出部分；嗅觉"
+      },
+      {
+        "label": "vt",
+        "text": "vt：嗅到；探出；用鼻子触"
+      },
+      {
+        "label": "vi",
+        "text": "vi：闻；嗅；探听；告密"
+      }
+    ]
   },
   {
     "chinese": "不",
     "english": "not",
-    "soundmark": "/nɒt/"
+    "soundmark": "/nɒt/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：不；非；未"
+      }
+    ]
   },
   {
     "chinese": "笔记",
     "english": "note",
-    "soundmark": "/nəʊt/"
+    "soundmark": "/nəʊt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：笔记；记录；注解；票据；符号；显要"
+      },
+      {
+        "label": "vt",
+        "text": "vt：记录；注解；注意"
+      }
+    ]
   },
   {
     "chinese": "笔记本",
     "english": "notebook",
-    "soundmark": "/ˈnəʊtbʊk/"
+    "soundmark": "/ˈnəʊtbʊk/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：笔记本；手册；期票簿"
+      }
+    ]
   },
   {
     "chinese": "什么都没有",
     "english": "nothing",
-    "soundmark": "/ˈnʌθɪŋ/"
+    "soundmark": "/ˈnʌθɪŋ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：无；不关紧要之事；零"
+      },
+      {
+        "label": "adv",
+        "text": "adv：毫不；决不"
+      },
+      {
+        "label": "int",
+        "text": "int：什么也没有；无"
+      }
+    ]
   },
   {
     "chinese": "通知",
     "english": "notice",
-    "soundmark": "/ˈnəʊtɪs/"
+    "soundmark": "/ˈnəʊtɪs/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：注意；布告；通知；预告；短评"
+      },
+      {
+        "label": "vt",
+        "text": "vt：注意；通知；评论；提及；关注"
+      },
+      {
+        "label": "vi",
+        "text": "vi：注意"
+      }
+    ]
   },
   {
     "chinese": "概念",
     "english": "notion",
-    "soundmark": "/ˈnəʊʃən/"
+    "soundmark": "/ˈnəʊʃən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：概念；观念；想法；打算；别致的小东西"
+      }
+    ]
   },
   {
     "chinese": "小说",
     "english": "novel",
-    "soundmark": "/nɒvl/"
+    "soundmark": "/nɒvl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：小说；长篇故事"
+      },
+      {
+        "label": "adj",
+        "text": "adj：新奇的；异常的"
+      }
+    ]
   },
   {
     "chinese": "小说家",
     "english": "novelist",
-    "soundmark": "/ˈnɒvɪlɪst/"
+    "soundmark": "/ˈnɒvɪlɪst/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：小说家"
+      }
+    ]
   },
   {
     "chinese": "十一月",
     "english": "November",
-    "soundmark": "/nəʊˈvembə(r)/"
+    "soundmark": "/nəʊˈvembə(r)/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：十一月"
+      }
+    ]
   },
   {
     "chinese": "现在",
     "english": "now",
-    "soundmark": "/naʊ/"
+    "soundmark": "/naʊ/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：现在；刚才；目前"
+      },
+      {
+        "label": "n",
+        "text": "n：现在"
+      },
+      {
+        "label": "adj",
+        "text": "adj：现在的"
+      },
+      {
+        "label": "conj",
+        "text": "conj：由于"
+      }
+    ]
   },
   {
     "chinese": "如今",
     "english": "nowadays",
-    "soundmark": "/ˈnaʊədeɪz/"
+    "soundmark": "/ˈnaʊədeɪz/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：现在；现时；当今"
+      },
+      {
+        "label": "adv",
+        "text": "adv：时下；现今"
+      }
+    ]
   },
   {
     "chinese": "无处",
     "english": "nowhere",
-    "soundmark": "/ˈnəʊweə/"
+    "soundmark": "/ˈnəʊweə/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：无处；到处都无"
+      }
+    ]
   },
   {
     "chinese": "核的",
     "english": "nuclear",
-    "soundmark": "/ˈnjuːklɪə/"
+    "soundmark": "/ˈnjuːklɪə/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：核子的；原子能的；核的；中心的"
+      }
+    ]
   },
   {
     "chinese": "数字",
     "english": "number",
-    "soundmark": "/ˈnʌmbə/"
+    "soundmark": "/ˈnʌmbə/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：数；数字；数目；号码"
+      },
+      {
+        "label": "vt",
+        "text": "vt：数；计算；共计"
+      },
+      {
+        "label": "vi",
+        "text": "vi：计算；报数"
+      }
+    ]
   },
   {
     "chinese": "众多的",
     "english": "numerous",
-    "soundmark": "/ˈnjuːmərəs/"
+    "soundmark": "/ˈnjuːmərəs/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：很多的；数目众多的；多数的"
+      }
+    ]
   },
   {
     "chinese": "护士",
     "english": "nurse",
-    "soundmark": "/nɜːs/"
+    "soundmark": "/nɜːs/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：护士；保姆；奶妈"
+      },
+      {
+        "label": "vt",
+        "text": "vt：看护；照顾；培养"
+      },
+      {
+        "label": "vi",
+        "text": "vi：喂奶；看护病人"
+      }
+    ]
   },
   {
     "chinese": "坚果",
     "english": "nut",
-    "soundmark": "/nʌt/"
+    "soundmark": "/nʌt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：坚果；核心；螺帽"
+      }
+    ]
   },
   {
     "chinese": "营养",
     "english": "nutrition",
-    "soundmark": "/njuːˈtrɪʃən/"
+    "soundmark": "/njuːˈtrɪʃən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：营养；营养学"
+      }
+    ]
   },
   {
     "chinese": "营养的",
     "english": "nutritional",
-    "soundmark": "/njuːˈtrɪʃənl/"
+    "soundmark": "/njuːˈtrɪʃənl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：营养的；滋养的"
+      }
+    ]
   },
   {
     "chinese": "营养师",
     "english": "nutritionist",
-    "soundmark": "/njuːˈtrɪʃənɪst/"
+    "soundmark": "/njuːˈtrɪʃənɪst/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：营养学家"
+      }
+    ]
   },
   {
     "chinese": "物体",
     "english": "object",
-    "soundmark": "/ˈɒbdʒɪkt/"
+    "soundmark": "/ˈɒbdʒɪkt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：物体；目标；目的；对象；宾语；客体"
+      },
+      {
+        "label": "vi",
+        "text": "vi：反对；抱反感"
+      },
+      {
+        "label": "vt",
+        "text": "vt：提出...来反对"
+      }
+    ]
   },
   {
     "chinese": "目标",
     "english": "objective",
-    "soundmark": "/ɒbˈdʒektɪv/"
+    "soundmark": "/ɒbˈdʒektɪv/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：目的；目标；宗旨；宾格；实物"
+      },
+      {
+        "label": "adj",
+        "text": "adj：客观的；如实的；无偏见的；宾格的"
+      }
+    ]
   },
   {
     "chinese": "义务",
     "english": "obligation",
-    "soundmark": "/ɒblɪˈɡeɪʃən/"
+    "soundmark": "/ɒblɪˈɡeɪʃən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：义务；责任；约束；契约；恩惠；债务"
+      }
+    ]
   },
   {
     "chinese": "观察",
     "english": "observe",
-    "soundmark": "/ɒbˈzɜːv/"
+    "soundmark": "/ɒbˈzɜːv/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：觉察到；遵守；注意到；庆祝"
+      },
+      {
+        "label": "vi",
+        "text": "vi：注意；评论"
+      }
+    ]
   },
   {
     "chinese": "障碍",
     "english": "obstacle",
-    "soundmark": "/ˈɒbstəkl/"
+    "soundmark": "/ˈɒbstəkl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：障碍；妨害物；阻碍"
+      }
+    ]
   },
   {
     "chinese": "着迷",
     "english": "obsess",
-    "soundmark": "/ɒbˈses/"
+    "soundmark": "/ɒbˈses/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：迷住；使困扰"
+      }
+    ]
   },
   {
     "chinese": "痴迷",
     "english": "obsession",
-    "soundmark": "/ɒbˈseʃən/"
+    "soundmark": "/ɒbˈseʃən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：困扰；困扰人的情绪"
+      }
+    ]
   },
   {
     "chinese": "强迫地",
     "english": "obsessively",
-    "soundmark": "/ɒbˈsesɪvli/"
+    "soundmark": "/ɒbˈsesɪvli/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：过分地；着迷地；着魔似地"
+      }
+    ]
   },
   {
     "chinese": "获得",
     "english": "obtain",
-    "soundmark": "/ɒbˈteɪn/"
+    "soundmark": "/ɒbˈteɪn/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：获得；达到"
+      },
+      {
+        "label": "vi",
+        "text": "vi：流行；得到公认"
+      }
+    ]
   },
   {
     "chinese": "明显的",
     "english": "obvious",
-    "soundmark": "/ˈɒbvɪəs/"
+    "soundmark": "/ˈɒbvɪəs/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：明显的；明白的；显然的；平淡无奇的"
+      }
+    ]
   },
   {
     "chinese": "显然",
     "english": "obviously",
-    "soundmark": "/ˈɒbvɪəsli/"
+    "soundmark": "/ˈɒbvɪəsli/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：显而易见地；明显地"
+      }
+    ]
   },
   {
     "chinese": "场合",
     "english": "occasion",
-    "soundmark": "/əˈkeɪʒən/"
+    "soundmark": "/əˈkeɪʒən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：场合；时机；机会；诱因；理由"
+      },
+      {
+        "label": "vt",
+        "text": "vt：惹起；引起"
+      }
+    ]
   },
   {
     "chinese": "职业",
     "english": "occupation",
-    "soundmark": "/ɒkjʊˈpeɪʃən/"
+    "soundmark": "/ɒkjʊˈpeɪʃən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：职业；占有；占有期；占领；占领军"
+      }
+    ]
   },
   {
     "chinese": "占据",
     "english": "occupy",
-    "soundmark": "/ˈɒkjʊpaɪ/"
+    "soundmark": "/ˈɒkjʊpaɪ/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：占领；占(时间、空间等)；住进；担任；使从事；使全神贯注"
+      }
+    ]
   },
   {
     "chinese": "发生",
     "english": "occur",
-    "soundmark": "/əˈkɜː/"
+    "soundmark": "/əˈkɜː/",
+    "grammar": [
+      {
+        "label": "vi",
+        "text": "vi：发生；被想到；存在"
+      }
+    ]
   },
   {
     "chinese": "海洋",
     "english": "oceano",
-    "soundmark": "/əʊʃiˈɑːnəʊ/"
+    "soundmark": "/əʊʃiˈɑːnəʊ/",
+    "grammar": [
+      {
+        "label": "abbr",
+        "text": "abbr：oceanologic(al)(ly) 海洋学的（地）; oceanologist 海洋学家; oceanology 海洋资源研究"
+      }
+    ]
   },
   {
     "chinese": "十月",
     "english": "October",
-    "soundmark": "/ɒkˈtəʊbə(r)/"
+    "soundmark": "/ɒkˈtəʊbə(r)/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：十月"
+      }
+    ]
   },
   {
     "chinese": "奇怪的",
     "english": "odd",
-    "soundmark": "/ɒd/"
+    "soundmark": "/ɒd/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：奇数的；古怪的；剩余的；零散的；各种各样的；少量的"
+      },
+      {
+        "label": "n",
+        "text": "n：奇特的事物；怪人"
+      }
+    ]
   },
   {
     "chinese": "…的",
     "english": "of",
-    "soundmark": "/ɒv/"
+    "soundmark": "/ɒv/",
+    "grammar": [
+      {
+        "label": "prep",
+        "text": "prep：的；属于"
+      }
+    ]
   },
   {
     "chinese": "离开",
     "english": "off",
-    "soundmark": "/ɒf/"
+    "soundmark": "/ɒf/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：关着的；不再生效的；处于...境况的；休假的；空闲的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：走开；掉；下；休息；出发；隔断"
+      },
+      {
+        "label": "prep",
+        "text": "prep：离开；脱落；不在从事；在...之外"
+      },
+      {
+        "label": "vi",
+        "text": "vi：离开；滚开"
+      },
+      {
+        "label": "vt",
+        "text": "vt：杀死"
+      },
+      {
+        "label": "n",
+        "text": "n：关闭状态"
+      }
+    ]
   },
   {
     "chinese": "冒犯",
     "english": "offend",
-    "soundmark": "/əˈfend/"
+    "soundmark": "/əˈfend/",
+    "grammar": [
+      {
+        "label": "v",
+        "text": "v：犯罪；冒犯；违反；进攻"
+      }
+    ]
   },
   {
     "chinese": "犯罪",
     "english": "offense",
-    "soundmark": "/əˈfens/"
+    "soundmark": "/əˈfens/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：犯罪；伤感情；攻击"
+      }
+    ]
   },
   {
     "chinese": "冒犯的",
     "english": "offensive",
-    "soundmark": "/əˈfensɪv/"
+    "soundmark": "/əˈfensɪv/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：令人不快的；侮辱的；攻击性的"
+      }
+    ]
   },
   {
     "chinese": "办公室",
     "english": "office",
-    "soundmark": "/ˈɒfɪs/"
+    "soundmark": "/ˈɒfɪs/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：办公室；部；公职；职责"
+      }
+    ]
   },
   {
     "chinese": "官员",
     "english": "officer",
-    "soundmark": "/ˈɒfɪsə/"
+    "soundmark": "/ˈɒfɪsə/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：军官；主管；官员；公务员"
+      },
+      {
+        "label": "vt",
+        "text": "vt：指挥"
+      }
+    ]
   },
   {
     "chinese": "官方的",
     "english": "official",
-    "soundmark": "/əˈfɪʃl/"
+    "soundmark": "/əˈfɪʃl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：官员；公务员；职员"
+      },
+      {
+        "label": "adj",
+        "text": "adj：公务的；官方的；正式的"
+      }
+    ]
   },
   {
     "chinese": "正式地",
     "english": "officially",
-    "soundmark": "/əˈfɪʃəli/"
+    "soundmark": "/əˈfɪʃəli/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：作为公务员；职务上；官方地"
+      }
+    ]
   },
   {
     "chinese": "经常",
     "english": "often",
-    "soundmark": "/ˈɒfn/"
+    "soundmark": "/ˈɒfn/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：时常；常常"
+      }
+    ]
   },
   {
     "chinese": "油",
     "english": "oil",
-    "soundmark": "/ɔɪl/"
+    "soundmark": "/ɔɪl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：油；石油；油画颜料"
+      },
+      {
+        "label": "vt",
+        "text": "vt：涂油于；使融化成油状；加油于"
+      },
+      {
+        "label": "vi",
+        "text": "vi：加燃油；融化"
+      }
+    ]
   },
   {
     "chinese": "好的",
     "english": "OK",
-    "soundmark": "/ˌoʊˈkeɪ/"
+    "soundmark": "/ˌoʊˈkeɪ/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：好；不错；可以"
+      },
+      {
+        "label": "adv",
+        "text": "adv：好；不错；可以"
+      },
+      {
+        "label": "n",
+        "text": "n：批准；认可"
+      }
+    ]
   },
   {
     "chinese": "旧的",
     "english": "old",
-    "soundmark": "/əʊld/"
+    "soundmark": "/əʊld/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：以前；往昔"
+      },
+      {
+        "label": "adj",
+        "text": "adj：老的；旧的；古老的；年长的；老练的"
+      }
+    ]
   },
   {
     "chinese": "橄榄",
     "english": "olive",
-    "soundmark": "/ˈɒlɪv/"
+    "soundmark": "/ˈɒlɪv/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：橄榄；橄榄树；橄榄色；橄榄枝"
+      },
+      {
+        "label": "adj",
+        "text": "adj：黄绿色的；黄褐色的；橄榄色的"
+      }
+    ]
   },
   {
     "chinese": "奥运会",
     "english": "Olympics",
-    "soundmark": "/oʊˈlɪmpɪks/"
+    "soundmark": "/oʊˈlɪmpɪks/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：奥林匹克运动会"
+      }
+    ]
   },
   {
     "chinese": "煎蛋卷",
     "english": "omelette",
-    "soundmark": "/ˈɒmlət/"
+    "soundmark": "/ˈɒmlət/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：煎蛋卷；炒蛋"
+      }
+    ]
   },
   {
     "chinese": "在...上",
     "english": "on",
-    "soundmark": "/ɒn/"
+    "soundmark": "/ɒn/",
+    "grammar": [
+      {
+        "label": "prep",
+        "text": "prep：在...之上"
+      },
+      {
+        "label": "adv",
+        "text": "adv：上去"
+      },
+      {
+        "label": "adj",
+        "text": "adj：正起作用的"
+      }
+    ]
   },
   {
     "chinese": "一次",
     "english": "once",
-    "soundmark": "/wɒns/"
+    "soundmark": "/wɒns/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：一次；曾经；一旦"
+      },
+      {
+        "label": "conj",
+        "text": "conj：一旦；一经"
+      },
+      {
+        "label": "n",
+        "text": "n：一次"
+      },
+      {
+        "label": "adj",
+        "text": "adj：从前的"
+      }
+    ]
   },
   {
     "chinese": "一",
     "english": "one",
-    "soundmark": "/wɒn/"
+    "soundmark": "/wɒn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：一(个)"
+      },
+      {
+        "label": "pron",
+        "text": "pron：一；任何人"
+      },
+      {
+        "label": "num",
+        "text": "num：一；一个"
+      },
+      {
+        "label": "adj",
+        "text": "adj：一致的；完整的"
+      }
+    ]
   },
   {
     "chinese": "洋葱",
     "english": "onion",
-    "soundmark": "/ˈʌnɪən/"
+    "soundmark": "/ˈʌnɪən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：洋葱"
+      },
+      {
+        "label": "vt",
+        "text": "vt：因洋葱使掉泪"
+      }
+    ]
   },
   {
     "chinese": "在线",
     "english": "online",
-    "soundmark": "/ˈɒnlaɪn/"
+    "soundmark": "/ˈɒnlaɪn/",
+    "grammar": [
+      {
+        "label": "",
+        "text": "在线"
+      }
+    ]
   },
   {
     "chinese": "只有",
     "english": "only",
-    "soundmark": "/ˈəʊnli/"
+    "soundmark": "/ˈəʊnli/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：唯一的；仅有的；最佳的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：只有；仅仅；只能"
+      },
+      {
+        "label": "conj",
+        "text": "conj：但是；不过"
+      }
+    ]
   },
   {
     "chinese": "到…上",
     "english": "onto",
-    "soundmark": "/ˈɒntʊ/"
+    "soundmark": "/ˈɒntʊ/",
+    "grammar": [
+      {
+        "label": "prep",
+        "text": "prep：在...之上"
+      }
+    ]
   },
   {
     "chinese": "开放的",
     "english": "open",
-    "soundmark": "/ˈəʊpən/"
+    "soundmark": "/ˈəʊpən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：公开；户外；空旷"
+      },
+      {
+        "label": "adj",
+        "text": "adj：开着的；开放的；开阔的；营业着的；公开的；悬而未决的"
+      },
+      {
+        "label": "vt",
+        "text": "vt：打开；公开；开放"
+      },
+      {
+        "label": "vi",
+        "text": "vi：展开；开始；展现"
+      }
+    ]
   },
   {
     "chinese": "歌剧",
     "english": "opera",
-    "soundmark": "/ˈɒpərə/"
+    "soundmark": "/ˈɒpərə/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：歌剧"
+      }
+    ]
   },
   {
     "chinese": "操作",
     "english": "operation",
-    "soundmark": "/ɒpəˈreɪʃən/"
+    "soundmark": "/ɒpəˈreɪʃən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：操作；动作；手术；运算；作用；业务"
+      }
+    ]
   },
   {
     "chinese": "操作员",
     "english": "operator",
-    "soundmark": "/ˈɒpəreɪtə/"
+    "soundmark": "/ˈɒpəreɪtə/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：操作员；行家；经纪人；算子；运算符"
+      }
+    ]
   },
   {
     "chinese": "意见",
     "english": "opinion",
-    "soundmark": "/əˈpɪnɪən/"
+    "soundmark": "/əˈpɪnɪən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：意见；评价；主张"
+      }
+    ]
   },
   {
     "chinese": "对手",
     "english": "opponent",
-    "soundmark": "/əˈpəʊnənt/"
+    "soundmark": "/əˈpəʊnənt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：对手；敌手；反对者"
+      },
+      {
+        "label": "adj",
+        "text": "adj：敌对的；反对的；对面的"
+      }
+    ]
   },
   {
     "chinese": "机会",
     "english": "opportunity",
-    "soundmark": "/ɒpəˈtjuːnɪti/"
+    "soundmark": "/ɒpəˈtjuːnɪti/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：机会；时机"
+      }
+    ]
   },
   {
     "chinese": "反对",
     "english": "oppose",
-    "soundmark": "/əˈpəʊz/"
+    "soundmark": "/əˈpəʊz/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：反对；以...对抗；抗争"
+      },
+      {
+        "label": "vi",
+        "text": "vi：反对"
+      }
+    ]
   },
   {
     "chinese": "相反的",
     "english": "opposite",
-    "soundmark": "/ˈɒpəsɪt/"
+    "soundmark": "/ˈɒpəsɪt/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：相对的；相反的；对面的"
+      },
+      {
+        "label": "prep",
+        "text": "prep：对面"
+      },
+      {
+        "label": "n",
+        "text": "n：对立面"
+      }
+    ]
   },
   {
     "chinese": "乐观的",
     "english": "optimistic",
-    "soundmark": "/ɒptɪˈmɪstɪk/"
+    "soundmark": "/ɒptɪˈmɪstɪk/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：乐观的；乐观主义的；乐天的"
+      }
+    ]
   },
   {
     "chinese": "选择",
     "english": "option",
-    "soundmark": "/ˈɒpʃən/"
+    "soundmark": "/ˈɒpʃən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：选择权；挑选；选项"
+      }
+    ]
   },
   {
     "chinese": "或者",
     "english": "or",
-    "soundmark": "/ɔː(r)/"
+    "soundmark": "/ɔː(r)/",
+    "grammar": [
+      {
+        "label": "conj",
+        "text": "conj：或；或者"
+      }
+    ]
   },
   {
     "chinese": "橙色",
     "english": "orange",
-    "soundmark": "/ˈɒrɪndʒ/"
+    "soundmark": "/ˈɒrɪndʒ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：柑橘；桔子；橘色"
+      },
+      {
+        "label": "adj",
+        "text": "adj：橘色的"
+      }
+    ]
   },
   {
     "chinese": "轨道",
     "english": "orbit",
-    "soundmark": "/ˈɔːbɪt/"
+    "soundmark": "/ˈɔːbɪt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：轨道；常轨；眼眶"
+      },
+      {
+        "label": "vt",
+        "text": "vt：绕...轨道而行"
+      },
+      {
+        "label": "vi",
+        "text": "vi：进入轨道；盘旋"
+      }
+    ]
   },
   {
     "chinese": "命令",
     "english": "order",
-    "soundmark": "/ˈɔːdə/"
+    "soundmark": "/ˈɔːdə/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：次序；规则；命令"
+      },
+      {
+        "label": "vi",
+        "text": "vi：命令；定货"
+      },
+      {
+        "label": "vt",
+        "text": "vt：整理；命令；定购"
+      },
+      {
+        "label": "n",
+        "text": "n：顺序；阶数"
+      }
+    ]
   },
   {
     "chinese": "普通的",
     "english": "ordinary",
-    "soundmark": "/ˈɔːdɪnəri/"
+    "soundmark": "/ˈɔːdɪnəri/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：平常的；普通的；平凡的"
+      },
+      {
+        "label": "n",
+        "text": "n：平常的人(或事)"
+      }
+    ]
   },
   {
     "chinese": "器官",
     "english": "organ",
-    "soundmark": "/ˈɔːɡən/"
+    "soundmark": "/ˈɔːɡən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：风琴；器官；元件；机构；机关"
+      }
+    ]
   },
   {
     "chinese": "有机的",
     "english": "organic",
-    "soundmark": "/ɔːˈɡænɪk/"
+    "soundmark": "/ɔːˈɡænɪk/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：器官的；有机的；组织的；根本的"
+      }
+    ]
   },
   {
     "chinese": "组织",
     "english": "organise",
-    "soundmark": "/ˈɔːɡənaɪz/"
+    "soundmark": "/ˈɔːɡənaɪz/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：组织；有机化；给予生机"
+      }
+    ]
   },
   {
     "chinese": "组织",
     "english": "organisation",
-    "soundmark": "/ɔːɡənaɪˈzeɪʃən/"
+    "soundmark": "/ɔːɡənaɪˈzeɪʃən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：组织；团体；体制；编制"
+      }
+    ]
   },
   {
     "chinese": "起源",
     "english": "origin",
-    "soundmark": "/ˈɒrɪdʒɪn/"
+    "soundmark": "/ˈɒrɪdʒɪn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：起源；起因；出身；开端"
+      }
+    ]
   },
   {
     "chinese": "原始的",
     "english": "original",
-    "soundmark": "/əˈrɪdʒɪnl/"
+    "soundmark": "/əˈrɪdʒɪnl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：最初的；原始的；有创意的"
+      },
+      {
+        "label": "n",
+        "text": "n：原物；原作"
+      }
+    ]
   },
   {
     "chinese": "独创性",
     "english": "originality",
-    "soundmark": "/ərɪdʒɪˈnælɪti/"
+    "soundmark": "/ərɪdʒɪˈnælɪti/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：创意；新奇；独创能力；原始"
+      }
+    ]
   },
   {
     "chinese": "其他的",
     "english": "other",
-    "soundmark": "/ˈʌðə/"
+    "soundmark": "/ˈʌðə/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：其他的；另外的；从前的"
+      },
+      {
+        "label": "pron",
+        "text": "pron：其他的；他人；另外一个"
+      }
+    ]
   },
   {
     "chinese": "否则",
     "english": "otherwise",
-    "soundmark": "/ˈʌðəwaɪz/"
+    "soundmark": "/ˈʌðəwaɪz/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：否则；不同地；别的方式"
+      }
+    ]
   },
   {
     "chinese": "应该",
     "english": "ought",
-    "soundmark": "/ɔːt/"
+    "soundmark": "/ɔːt/",
+    "grammar": [
+      {
+        "label": "aux",
+        "text": "aux：应该；大概"
+      },
+      {
+        "label": "n",
+        "text": "n：责任"
+      }
+    ]
   },
   {
     "chinese": "到",
     "english": "to",
-    "soundmark": "/tuː/"
+    "soundmark": "/tuː/",
+    "grammar": [
+      {
+        "label": "prep",
+        "text": "prep：到；向；趋于"
+      },
+      {
+        "label": "adv",
+        "text": "adv：向前"
+      }
+    ]
   },
   {
     "chinese": "我们的",
     "english": "our",
-    "soundmark": "/aʊə/"
+    "soundmark": "/aʊə/",
+    "grammar": [
+      {
+        "label": "pron",
+        "text": "pron：我们的"
+      }
+    ]
   },
   {
     "chinese": "我们的",
     "english": "ours",
-    "soundmark": "/aʊəz/"
+    "soundmark": "/aʊəz/",
+    "grammar": [
+      {
+        "label": "pron",
+        "text": "pron：我们的"
+      }
+    ]
   },
   {
     "chinese": "我们自己",
     "english": "ourselves",
-    "soundmark": "/aʊəˈselvz/"
+    "soundmark": "/aʊəˈselvz/",
+    "grammar": [
+      {
+        "label": "pron",
+        "text": "pron：我们自己"
+      }
+    ]
   },
   {
     "chinese": "我们的",
     "english": "our",
-    "soundmark": "/ˈaʊə(r)/"
+    "soundmark": "/ˈaʊə(r)/",
+    "grammar": [
+      {
+        "label": "pron",
+        "text": "pron：我们的"
+      }
+    ]
   },
   {
     "chinese": "附属建筑",
     "english": "outbuilding",
-    "soundmark": "/aʊtˈbɪldɪŋ/"
+    "soundmark": "/aʊtˈbɪldɪŋ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：外屋"
+      }
+    ]
   },
   {
     "chinese": "结果",
     "english": "outcome",
-    "soundmark": "/ˈaʊtkʌm/"
+    "soundmark": "/ˈaʊtkʌm/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：结果；出口"
+      }
+    ]
   },
   {
     "chinese": "装备",
     "english": "outfit",
-    "soundmark": "/ˈaʊtfɪt/"
+    "soundmark": "/ˈaʊtfɪt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：用具；配备；机构"
+      },
+      {
+        "label": "vt",
+        "text": "vt：配备；供应"
+      },
+      {
+        "label": "vi",
+        "text": "vi：得到装备"
+      }
+    ]
   },
   {
     "chinese": "外向的",
     "english": "outgoing",
-    "soundmark": "/aʊtˈɡəʊɪŋ/"
+    "soundmark": "/aʊtˈɡəʊɪŋ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：外出；开支；流出"
+      },
+      {
+        "label": "adj",
+        "text": "adj：喜欢外出的；即将离职的；乐于助人的"
+      }
+    ]
   },
   {
     "chinese": "轮廓",
     "english": "outline",
-    "soundmark": "/ˈaʊtlaɪn/"
+    "soundmark": "/ˈaʊtlaɪn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：大纲；轮廓；概要"
+      },
+      {
+        "label": "vt",
+        "text": "vt：描画轮廓；描述要点"
+      },
+      {
+        "label": "n",
+        "text": "n：大纲；分级；轮廓"
+      }
+    ]
   },
   {
     "chinese": "失业的",
     "english": "out-of-work",
-    "soundmark": "/aʊt əv ˈwɜːk/"
+    "soundmark": "/aʊt əv ˈwɜːk/",
+    "grammar": [
+      {
+        "label": "",
+        "text": "失业的"
+      }
+    ]
   },
   {
     "chinese": "输出",
     "english": "output",
-    "soundmark": "/ˈaʊtpʊt/"
+    "soundmark": "/ˈaʊtpʊt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：输出；产品；产量"
+      }
+    ]
   },
   {
     "chinese": "外面",
     "english": "outside",
-    "soundmark": "/aʊtˈsaɪd/"
+    "soundmark": "/aʊtˈsaɪd/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：外面；外表；外界"
+      },
+      {
+        "label": "adj",
+        "text": "adj：外面的；外表的；外界的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：外面；外表；外界"
+      }
+    ]
   },
   {
     "chinese": "杰出的",
     "english": "outstanding",
-    "soundmark": "/aʊtˈstændɪŋ/"
+    "soundmark": "/aʊtˈstændɪŋ/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：杰出的；突出的；未偿付的；未决定的"
+      }
+    ]
   },
   {
     "chinese": "烤箱",
     "english": "oven",
-    "soundmark": "/ˈʌvən/"
+    "soundmark": "/ˈʌvən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：烤箱；灶；子宫"
+      }
+    ]
   },
   {
     "chinese": "在...上方",
     "english": "over",
-    "soundmark": "/ˈəʊvə(r)/"
+    "soundmark": "/ˈəʊvə(r)/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：结束；越过；从头到尾"
+      },
+      {
+        "label": "prep",
+        "text": "prep：在...之上；遍于...之上；越过"
+      },
+      {
+        "label": "adj",
+        "text": "adj：上面的"
+      },
+      {
+        "label": "vt",
+        "text": "vt：越过"
+      }
+    ]
   },
   {
     "chinese": "总体的",
     "english": "overall",
-    "soundmark": "/əʊvərˈɔːl/"
+    "soundmark": "/əʊvərˈɔːl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：全部的；全体的；从头至尾的；一切在内的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：从头到尾；总的说来"
+      },
+      {
+        "label": "n",
+        "text": "n：罩衫；工作服"
+      }
+    ]
   },
   {
     "chinese": "克服",
     "english": "overcome",
-    "soundmark": "/əʊvəˈkʌm/"
+    "soundmark": "/əʊvəˈkʌm/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：战胜；克服；胜过"
+      },
+      {
+        "label": "vi",
+        "text": "vi：得胜"
+      }
+    ]
   },
   {
     "chinese": "海外的",
     "english": "overseas",
-    "soundmark": "/əʊvəˈsiːz/"
+    "soundmark": "/əʊvəˈsiːz/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：海外的；国外的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：在海外；在国外"
+      }
+    ]
   },
   {
     "chinese": "超重的",
     "english": "overweight",
-    "soundmark": "/əʊvəˈweɪt/"
+    "soundmark": "/əʊvəˈweɪt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：超过重量；过重；优势"
+      },
+      {
+        "label": "adj",
+        "text": "adj：超过重量的；超重的"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使超重；重于；过于重视"
+      }
+    ]
   },
   {
     "chinese": "欠",
     "english": "owe",
-    "soundmark": "/əʊ/"
+    "soundmark": "/əʊ/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：亏欠；负...债；归功于；怀有；应给予；感恩"
+      },
+      {
+        "label": "vi",
+        "text": "vi：欠钱"
+      }
+    ]
   },
   {
     "chinese": "自己的",
     "english": "own",
-    "soundmark": "/əʊn/"
+    "soundmark": "/əʊn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：自己的"
+      },
+      {
+        "label": "adj",
+        "text": "adj：自己的；嫡亲的；同胞的"
+      },
+      {
+        "label": "vt",
+        "text": "vt：拥有；支配；自认；承认；顺从于"
+      },
+      {
+        "label": "vi",
+        "text": "vi：承认；供认"
+      }
+    ]
   },
   {
     "chinese": "所有者",
     "english": "owner",
-    "soundmark": "/ˈəʊnə/"
+    "soundmark": "/ˈəʊnə/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：拥有者；物主；所有人"
+      }
+    ]
   },
   {
     "chinese": "氧气",
     "english": "oxygen",
-    "soundmark": "/ˈɒksɪdʒən/"
+    "soundmark": "/ˈɒksɪdʒən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：氧"
+      }
+    ]
   },
   {
     "chinese": "步伐",
     "english": "pace",
-    "soundmark": "/peɪs/"
+    "soundmark": "/peɪs/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：速度；步调；步法"
+      },
+      {
+        "label": "vi",
+        "text": "vi：踱步；缓慢走"
+      },
+      {
+        "label": "vt",
+        "text": "vt：用步测；踱步于"
+      }
+    ]
   },
   {
     "chinese": "太平洋",
     "english": "Pacific",
-    "soundmark": "/pəˈsɪfɪk/"
+    "soundmark": "/pəˈsɪfɪk/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：太平洋"
+      },
+      {
+        "label": "adj",
+        "text": "adj：太平洋的；太平洋沿岸的；爱好和平的；安静的；平息的"
+      }
+    ]
   },
   {
     "chinese": "包装",
     "english": "pack",
-    "soundmark": "/pæk/"
+    "soundmark": "/pæk/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：包裹；一伙；一副；背包；包装"
+      },
+      {
+        "label": "vt",
+        "text": "vt：包装；捆扎；塞满；压紧；挑选"
+      },
+      {
+        "label": "vi",
+        "text": "vi：包装货物；挤；群集；被包装"
+      }
+    ]
   },
   {
     "chinese": "包裹",
     "english": "package",
-    "soundmark": "/ˈpækɪdʒ/"
+    "soundmark": "/ˈpækɪdʒ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：包裹；套装软件；包；包装用物；程序包"
+      },
+      {
+        "label": "vt",
+        "text": "vt：包装；打包"
+      },
+      {
+        "label": "adj",
+        "text": "adj：一揽子的"
+      }
+    ]
   },
   {
     "chinese": "拥挤的",
     "english": "packed",
-    "soundmark": "/pækt/"
+    "soundmark": "/pækt/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：充满...的；满座的；挤得满满的；压坚实的；塞满了...的；挤满了人的"
+      }
+    ]
   },
   {
     "chinese": "小包",
     "english": "packet",
-    "soundmark": "/ˈpækɪt/"
+    "soundmark": "/ˈpækɪt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：小包；一批信件；大量；信息包"
+      },
+      {
+        "label": "vt",
+        "text": "vt：打包；装进小包"
+      }
+    ]
   },
   {
     "chinese": "异教徒",
     "english": "pagan",
-    "soundmark": "/ˈpeɪɡən/"
+    "soundmark": "/ˈpeɪɡən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：异教徒；无宗教信仰者"
+      },
+      {
+        "label": "adj",
+        "text": "adj：异教的；异教徒的"
+      }
+    ]
   },
   {
     "chinese": "页",
     "english": "page",
-    "soundmark": "/peɪdʒ/"
+    "soundmark": "/peɪdʒ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：页；记录；事件；专栏；男侍"
+      },
+      {
+        "label": "vt",
+        "text": "vt：标明...的页数；翻...的书页；分页排版；呼叫；侍候"
+      },
+      {
+        "label": "vi",
+        "text": "vi：翻书页；侍侯"
+      }
+    ]
   },
   {
     "chinese": "疼痛",
     "english": "pain",
-    "soundmark": "/peɪn/"
+    "soundmark": "/peɪn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：痛苦；疼痛；辛苦"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使痛苦；痛苦"
+      },
+      {
+        "label": "vi",
+        "text": "vi：作痛；疼"
+      }
+    ]
   },
   {
     "chinese": "止痛药",
     "english": "painkiller",
-    "soundmark": "/ˈpeɪŋkɪlə/"
+    "soundmark": "/ˈpeɪŋkɪlə/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：解痛药；止痛片；止痛药"
+      }
+    ]
   },
   {
     "chinese": "画",
     "english": "paint",
-    "soundmark": "/peɪnt/"
+    "soundmark": "/peɪnt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：油漆；颜料；绘画作品；涂漆"
+      },
+      {
+        "label": "vt",
+        "text": "vt：油漆；绘；画；描绘；装饰；点缀"
+      },
+      {
+        "label": "vi",
+        "text": "vi：绘画；涂漆"
+      }
+    ]
   },
   {
     "chinese": "一对",
     "english": "pair",
-    "soundmark": "/peə/"
+    "soundmark": "/peə/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：一双；一对；一副"
+      },
+      {
+        "label": "v",
+        "text": "v：(使)成对"
+      }
+    ]
   },
   {
     "chinese": "宫殿",
     "english": "palace",
-    "soundmark": "/ˈpælɪs/"
+    "soundmark": "/ˈpælɪs/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：宫；宫殿；华丽大厦"
+      }
+    ]
   },
   {
     "chinese": "苍白的",
     "english": "pale",
-    "soundmark": "/peɪl/"
+    "soundmark": "/peɪl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：栅栏；界线；范围"
+      },
+      {
+        "label": "adj",
+        "text": "adj：苍白的；暗淡的；无力的"
+      },
+      {
+        "label": "vi",
+        "text": "vi：变苍白；变暗；失色"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使变苍白；使失色；用栅栏围"
+      }
+    ]
   }
 ]

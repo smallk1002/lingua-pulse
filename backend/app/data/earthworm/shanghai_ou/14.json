@@ -2,651 +2,1843 @@
   {
     "chinese": "匆忙",
     "english": "haste",
-    "soundmark": "/heɪst/"
+    "soundmark": "/heɪst/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：匆忙；急忙"
+      }
+    ]
   },
   {
     "chinese": "帽子",
     "english": "hat",
-    "soundmark": "/hæt/"
+    "soundmark": "/hæt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：帽子"
+      },
+      {
+        "label": "vt",
+        "text": "vt：给...戴帽子"
+      }
+    ]
   },
   {
     "chinese": "孵化",
     "english": "hatch",
-    "soundmark": "/hætʃ/"
+    "soundmark": "/hætʃ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：孵化；舱口"
+      },
+      {
+        "label": "vt",
+        "text": "vt：孵；孵出；策划"
+      },
+      {
+        "label": "vi",
+        "text": "vi：孵化"
+      }
+    ]
   },
   {
     "chinese": "恨",
     "english": "hate",
-    "soundmark": "/heɪt/"
+    "soundmark": "/heɪt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：憎恨；恨；厌恶"
+      },
+      {
+        "label": "vt",
+        "text": "vt：憎恨；憎恶"
+      },
+      {
+        "label": "vi",
+        "text": "vi：仇恨"
+      }
+    ]
   },
   {
     "chinese": "有",
     "english": "have",
-    "soundmark": "/hæv/"
+    "soundmark": "/hæv/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：有；怀有；拿；进行"
+      },
+      {
+        "label": "aux",
+        "text": "aux：已经"
+      }
+    ]
   },
   {
     "chinese": "榛子",
     "english": "hazel",
-    "soundmark": "/ˈheɪzl/"
+    "soundmark": "/ˈheɪzl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：榛子；榛树；淡褐色"
+      },
+      {
+        "label": "adj",
+        "text": "adj：榛树的；淡褐色的"
+      }
+    ]
   },
   {
     "chinese": "危险",
     "english": "hazard",
-    "soundmark": "/ˈhæzərd/"
+    "soundmark": "/ˈhæzərd/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：冒险；危险；机会"
+      },
+      {
+        "label": "vt",
+        "text": "vt：冒...的危险；赌运气；使冒危险"
+      }
+    ]
   },
   {
     "chinese": "他",
     "english": "he",
-    "soundmark": "/hiː/"
+    "soundmark": "/hiː/",
+    "grammar": [
+      {
+        "label": "pron",
+        "text": "pron：他"
+      },
+      {
+        "label": "n",
+        "text": "n：男孩；男人；雄性动物"
+      }
+    ]
   },
   {
     "chinese": "头",
     "english": "head",
-    "soundmark": "/hɛd/"
+    "soundmark": "/hɛd/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：头；头脑；领袖；脑袋；最前的部分"
+      },
+      {
+        "label": "vt",
+        "text": "vt：为首；朝向；前进；用头顶"
+      },
+      {
+        "label": "vi",
+        "text": "vi：朝特定方向行进；(作物)结穗"
+      },
+      {
+        "label": "adj",
+        "text": "adj：头的；在顶端的；主要的"
+      }
+    ]
   },
   {
     "chinese": "头痛",
     "english": "headache",
-    "soundmark": "/ˈhɛdeɪk/"
+    "soundmark": "/ˈhɛdeɪk/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：头痛；令人头痛之事"
+      }
+    ]
   },
   {
     "chinese": "重金属乐迷",
     "english": "headbanger",
-    "soundmark": "/ˈhɛdbæŋər/"
+    "soundmark": "/ˈhɛdbæŋər/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：随着音乐猛烈摇头晃脑的人；大声音乐迷"
+      }
+    ]
   },
   {
     "chinese": "标题",
     "english": "headline",
-    "soundmark": "/ˈhɛdlaɪn/"
+    "soundmark": "/ˈhɛdlaɪn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：大标题；新闻摘要"
+      },
+      {
+        "label": "vt",
+        "text": "vt：为...做标题；写标题"
+      }
+    ]
   },
   {
     "chinese": "治愈",
     "english": "heal",
-    "soundmark": "/hiːl/"
+    "soundmark": "/hiːl/",
+    "grammar": [
+      {
+        "label": "vi",
+        "text": "vi：痊愈"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使复原；使和解；治愈"
+      }
+    ]
   },
   {
     "chinese": "健康",
     "english": "health",
-    "soundmark": "/hɛlθ/"
+    "soundmark": "/hɛlθ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：健康；卫生；蓬勃；健康状态"
+      }
+    ]
   },
   {
     "chinese": "健康的",
     "english": "healthy",
-    "soundmark": "/ˈhɛlθi/"
+    "soundmark": "/ˈhɛlθi/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：健康的；有益健康的；卫生的"
+      }
+    ]
   },
   {
     "chinese": "听到",
     "english": "hear",
-    "soundmark": "/hɪə(r)/"
+    "soundmark": "/hɪə(r)/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：听到；倾听；听说；审理"
+      },
+      {
+        "label": "vi",
+        "text": "vi：听见；听"
+      }
+    ]
   },
   {
     "chinese": "心",
     "english": "heart",
-    "soundmark": "/hɑːrt/"
+    "soundmark": "/hɑːrt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：心；心脏；中心；内心；感情；精神"
+      },
+      {
+        "label": "vt",
+        "text": "vt：鼓励"
+      }
+    ]
   },
   {
     "chinese": "热",
     "english": "heat",
-    "soundmark": "/hiːt/"
+    "soundmark": "/hiːt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：热；热度；体温；高潮"
+      },
+      {
+        "label": "vi",
+        "text": "vi：加热；激昂；加剧"
+      },
+      {
+        "label": "vt",
+        "text": "vt：把...加热；使激动"
+      }
+    ]
   },
   {
     "chinese": "重的",
     "english": "heavy",
-    "soundmark": "/ˈhɛvi/"
+    "soundmark": "/ˈhɛvi/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：重的；巨大的；沉重的；笨重的；过度的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：沉重地"
+      },
+      {
+        "label": "n",
+        "text": "n：重物；严肃角色"
+      }
+    ]
   },
   {
     "chinese": "脚跟",
     "english": "heel",
-    "soundmark": "/hiːl/"
+    "soundmark": "/hiːl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：脚后跟；踵；后部；倾侧"
+      },
+      {
+        "label": "vt",
+        "text": "vt：尾随；装以鞋跟；倾侧；追赶"
+      },
+      {
+        "label": "vi",
+        "text": "vi：紧随；用脚后跟传球"
+      }
+    ]
   },
   {
     "chinese": "高度",
     "english": "height",
-    "soundmark": "/haɪt/"
+    "soundmark": "/haɪt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：高度；海拔；高地；顶点"
+      }
+    ]
   },
   {
     "chinese": "直升机",
     "english": "helicopter",
-    "soundmark": "/ˈhɛlɪkɒptər/"
+    "soundmark": "/ˈhɛlɪkɒptər/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：直升机"
+      },
+      {
+        "label": "vt",
+        "text": "vt：由直升机运送"
+      },
+      {
+        "label": "vi",
+        "text": "vi：乘直升机"
+      }
+    ]
   },
   {
     "chinese": "你好",
     "english": "hello",
-    "soundmark": "/həˈloʊ/"
+    "soundmark": "/həˈloʊ/",
+    "grammar": [
+      {
+        "label": "int",
+        "text": "int：喂；嘿"
+      }
+    ]
   },
   {
     "chinese": "头盔",
     "english": "helmet",
-    "soundmark": "/ˈhɛlmɪt/"
+    "soundmark": "/ˈhɛlmɪt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：钢盔；盔；防护帽"
+      },
+      {
+        "label": "vt",
+        "text": "vt：给...戴头盔"
+      }
+    ]
   },
   {
     "chinese": "帮助",
     "english": "help",
-    "soundmark": "/help/"
+    "soundmark": "/help/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：帮忙；帮助者；补救办法；有益的东西"
+      },
+      {
+        "label": "vt",
+        "text": "vt：帮助；帮忙；接济；治疗；款待"
+      },
+      {
+        "label": "vi",
+        "text": "vi：有用；救命；招待"
+      }
+    ]
   },
   {
     "chinese": "有帮助的",
     "english": "helpful",
-    "soundmark": "/ˈhɛlpfʊl/"
+    "soundmark": "/ˈhɛlpfʊl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：有帮助的；有益的；有用的"
+      }
+    ]
   },
   {
     "chinese": "母鸡",
     "english": "hen",
-    "soundmark": "/hɛn/"
+    "soundmark": "/hɛn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：母鸡；雌禽"
+      }
+    ]
   },
   {
     "chinese": "因此",
     "english": "hence",
-    "soundmark": "/hɛns/"
+    "soundmark": "/hɛns/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：因此；从此"
+      }
+    ]
   },
   {
     "chinese": "草药",
     "english": "herb",
-    "soundmark": "/hɜːrb/"
+    "soundmark": "/hɜːrb/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：药草；香草"
+      }
+    ]
   },
   {
     "chinese": "这里",
     "english": "here",
-    "soundmark": "/hɪə(r)/"
+    "soundmark": "/hɪə(r)/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：在这里；此时；这里"
+      },
+      {
+        "label": "n",
+        "text": "n：这里"
+      }
+    ]
   },
   {
     "chinese": "英雄",
     "english": "hero",
-    "soundmark": "/ˈhɪroʊ/"
+    "soundmark": "/ˈhɪroʊ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：英雄；超越常人者；男主角"
+      }
+    ]
   },
   {
     "chinese": "她的",
     "english": "hers",
-    "soundmark": "/hɜːrz/"
+    "soundmark": "/hɜːrz/",
+    "grammar": [
+      {
+        "label": "pron",
+        "text": "pron：她的"
+      }
+    ]
   },
   {
     "chinese": "她自己",
     "english": "herself",
-    "soundmark": "/hɜːrˈsɛlf/"
+    "soundmark": "/hɜːrˈsɛlf/",
+    "grammar": [
+      {
+        "label": "pron",
+        "text": "pron：她自己；她亲自"
+      }
+    ]
   },
   {
     "chinese": "犹豫",
     "english": "hesitate",
-    "soundmark": "/ˈhɛzɪteɪt/"
+    "soundmark": "/ˈhɛzɪteɪt/",
+    "grammar": [
+      {
+        "label": "vi",
+        "text": "vi：犹豫；迟疑；踌躇；支吾；停顿"
+      }
+    ]
   },
   {
     "chinese": "嗨",
     "english": "hi",
-    "soundmark": "/haɪ/"
+    "soundmark": "/haɪ/",
+    "grammar": [
+      {
+        "label": "int",
+        "text": "int：喂"
+      }
+    ]
   },
   {
     "chinese": "隐藏",
     "english": "hide",
-    "soundmark": "/haɪd/"
+    "soundmark": "/haɪd/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：兽皮；迹象；躲藏处"
+      },
+      {
+        "label": "vt",
+        "text": "vt：藏；隐瞒；遮避；剥...的皮；隐藏"
+      },
+      {
+        "label": "vi",
+        "text": "vi：躲藏"
+      }
+    ]
   },
   {
     "chinese": "高的",
     "english": "high",
-    "soundmark": "/haɪ/"
+    "soundmark": "/haɪ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：高度；高处"
+      },
+      {
+        "label": "adj",
+        "text": "adj：高的；高级的；主要的；高尚的；高原的；高音的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：高度地；奢侈地"
+      }
+    ]
   },
   {
     "chinese": "高保真",
     "english": "hi-fi",
-    "soundmark": "/ˌhaɪ ˈfaɪ/"
+    "soundmark": "/ˌhaɪ ˈfaɪ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：高保真度"
+      },
+      {
+        "label": "adj",
+        "text": "adj：高保真度的"
+      }
+    ]
   },
   {
     "chinese": "高跟鞋",
     "english": "highheel",
-    "soundmark": "/ˈhaɪ hiːl/"
+    "soundmark": "/ˈhaɪ hiːl/",
+    "grammar": [
+      {
+        "label": "",
+        "text": "高跟鞋"
+      }
+    ]
   },
   {
     "chinese": "每小时的",
     "english": "hourly",
-    "soundmark": "/ˈaʊərli/"
+    "soundmark": "/ˈaʊərli/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：每小时的；以小时计的；频繁的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：每小时地；频繁地；不绝地"
+      }
+    ]
   },
   {
     "chinese": "强调",
     "english": "highlight",
-    "soundmark": "/ˈhaɪlaɪt/"
+    "soundmark": "/ˈhaɪlaɪt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：加亮区；精彩场面"
+      },
+      {
+        "label": "vt",
+        "text": "vt：加亮；使显著；以强光照射；突出"
+      }
+    ]
   },
   {
     "chinese": "徒步",
     "english": "hike",
-    "soundmark": "/haɪk/"
+    "soundmark": "/haɪk/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：徒步旅行；远足；涨价；提高"
+      },
+      {
+        "label": "vi",
+        "text": "vi：步行；徒步旅行；上升"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使高涨；拉起"
+      }
+    ]
   },
   {
     "chinese": "山",
     "english": "hill",
-    "soundmark": "/hɪl/"
+    "soundmark": "/hɪl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：小山；丘陵；小土堆"
+      },
+      {
+        "label": "vt",
+        "text": "vt：作成土堆；堆成小丘"
+      }
+    ]
   },
   {
     "chinese": "他",
     "english": "him",
-    "soundmark": "/hɪm/"
+    "soundmark": "/hɪm/",
+    "grammar": [
+      {
+        "label": "pron",
+        "text": "pron：他"
+      }
+    ]
   },
   {
     "chinese": "臀部",
     "english": "hip",
-    "soundmark": "/hɪp/"
+    "soundmark": "/hɪp/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：臀部；蔷薇果；忧郁"
+      },
+      {
+        "label": "adj",
+        "text": "adj：熟悉内情的"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使忧郁；给(屋顶)造屋脊"
+      },
+      {
+        "label": "int",
+        "text": "int：喝彩声"
+      }
+    ]
   },
   {
     "chinese": "他自己",
     "english": "himself",
-    "soundmark": "/hɪmˈsɛlf/"
+    "soundmark": "/hɪmˈsɛlf/",
+    "grammar": [
+      {
+        "label": "pron",
+        "text": "pron：他自己；他亲自"
+      }
+    ]
   },
   {
     "chinese": "雇佣",
     "english": "hire",
-    "soundmark": "/haɪər/"
+    "soundmark": "/haɪər/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：租金；租用；雇用"
+      },
+      {
+        "label": "vt",
+        "text": "vt：雇请；出租"
+      },
+      {
+        "label": "vi",
+        "text": "vi：受雇"
+      }
+    ]
   },
   {
     "chinese": "他的",
     "english": "his",
-    "soundmark": "/hɪz/"
+    "soundmark": "/hɪz/",
+    "grammar": [
+      {
+        "label": "pron",
+        "text": "pron：他的"
+      }
+    ]
   },
   {
     "chinese": "历史的",
     "english": "historic",
-    "soundmark": "/hɪˈstɒrɪk/"
+    "soundmark": "/hɪˈstɒrɪk/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：历史上著名的；有历史性的"
+      }
+    ]
   },
   {
     "chinese": "历史的",
     "english": "historical",
-    "soundmark": "/hɪˈstɒrɪkl/"
+    "soundmark": "/hɪˈstɒrɪkl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：历史的；史实的；历史上的"
+      }
+    ]
   },
   {
     "chinese": "历史",
     "english": "history",
-    "soundmark": "/ˈhɪstəri/"
+    "soundmark": "/ˈhɪstəri/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：历史；过去；经历；发展过程；历史学；过去的事"
+      }
+    ]
   },
   {
     "chinese": "打击",
     "english": "hit",
-    "soundmark": "/hɪt/"
+    "soundmark": "/hɪt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：打击；打；冲撞；讽刺"
+      },
+      {
+        "label": "vt",
+        "text": "vt：打；打击；碰撞；打中；袭击；偶然碰上"
+      },
+      {
+        "label": "vi",
+        "text": "vi：打；打中；打击；碰撞；偶然碰上"
+      }
+    ]
   },
   {
     "chinese": "高科技",
     "english": "hi-tech",
-    "soundmark": "/ˌhaɪ ˈtɛk/"
+    "soundmark": "/ˌhaɪ ˈtɛk/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：高技术的"
+      }
+    ]
   },
   {
     "chinese": "你好",
     "english": "hiya",
-    "soundmark": "/ˈhaɪjə/"
+    "soundmark": "/ˈhaɪjə/",
+    "grammar": [
+      {
+        "label": "int",
+        "text": "int：你好!"
+      }
+    ]
   },
   {
     "chinese": "爱好",
     "english": "hobby",
-    "soundmark": "/ˈhɒbi/"
+    "soundmark": "/ˈhɒbi/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：嗜好；癖好；爱好"
+      }
+    ]
   },
   {
     "chinese": "曲棍球",
     "english": "hockey",
-    "soundmark": "/ˈhɒki/"
+    "soundmark": "/ˈhɒki/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：冰球；曲棍球"
+      }
+    ]
   },
   {
     "chinese": "持有",
     "english": "hold",
-    "soundmark": "/hoʊld/"
+    "soundmark": "/hoʊld/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：把握；把持力；柄；控制；掌握；监禁"
+      },
+      {
+        "label": "vt",
+        "text": "vt：保存；握住；拿住；占据；持有；拥有"
+      },
+      {
+        "label": "vi",
+        "text": "vi：支持；持续；有效"
+      },
+      {
+        "label": "n",
+        "text": "n：保留"
+      }
+    ]
   },
   {
     "chinese": "洞",
     "english": "hole",
-    "soundmark": "/hoʊl/"
+    "soundmark": "/hoʊl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：孔；洞；穴；漏洞"
+      },
+      {
+        "label": "vt",
+        "text": "vt：挖洞；掘坑"
+      },
+      {
+        "label": "vi",
+        "text": "vi：进洞；凿洞"
+      }
+    ]
   },
   {
     "chinese": "假日",
     "english": "holiday",
-    "soundmark": "/ˈhɒlədeɪ/"
+    "soundmark": "/ˈhɒlədeɪ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：假日；假期；节日"
+      },
+      {
+        "label": "vi",
+        "text": "vi：度假"
+      }
+    ]
   },
   {
     "chinese": "家",
     "english": "home",
-    "soundmark": "/həʊm/"
+    "soundmark": "/həʊm/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：家；避难所；故乡"
+      },
+      {
+        "label": "adj",
+        "text": "adj：家庭的；国内的；打中目标的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：在家；在本国；打中目标地"
+      }
+    ]
   },
   {
     "chinese": "家乡",
     "english": "hometown",
-    "soundmark": "/ˈhoʊmtaʊn/"
+    "soundmark": "/ˈhoʊmtaʊn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：故乡；家乡"
+      }
+    ]
   },
   {
     "chinese": "家庭作业",
     "english": "homework",
-    "soundmark": "/ˈhoʊmwɜːrk/"
+    "soundmark": "/ˈhoʊmwɜːrk/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：家庭作业；家里做的工作"
+      }
+    ]
   },
   {
     "chinese": "诚实的",
     "english": "honest",
-    "soundmark": "/ˈɒnɪst/"
+    "soundmark": "/ˈɒnɪst/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：诚实的；坦直的；可靠的"
+      }
+    ]
   },
   {
     "chinese": "蜂蜜",
     "english": "honey",
-    "soundmark": "/ˈhʌni/"
+    "soundmark": "/ˈhʌni/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：蜂蜜；甜蜜；爱人"
+      },
+      {
+        "label": "adj",
+        "text": "adj：蜂蜜似的；甜蜜的；甘美的"
+      },
+      {
+        "label": "vt",
+        "text": "vt：加蜜使甜；对...说甜言蜜语"
+      },
+      {
+        "label": "vi",
+        "text": "vi：说甜言蜜语；奉承"
+      }
+    ]
   },
   {
     "chinese": "荣誉",
     "english": "honour",
-    "soundmark": "/ˈɒnər/"
+    "soundmark": "/ˈɒnər/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：荣誉；头衔；信用；尊敬；名誉；阁下"
+      },
+      {
+        "label": "vt",
+        "text": "vt：尊敬；授予荣誉；承兑；实践"
+      }
+    ]
   },
   {
     "chinese": "吸尘器",
     "english": "hoover",
-    "soundmark": "/ˈhuːvər/"
+    "soundmark": "/ˈhuːvər/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：胡佛电动吸尘器"
+      },
+      {
+        "label": "vi",
+        "text": "vi：用真空吸尘器打扫"
+      }
+    ]
   },
   {
     "chinese": "希望",
     "english": "hope",
-    "soundmark": "/həʊp/"
+    "soundmark": "/həʊp/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：希望；信心；期待"
+      },
+      {
+        "label": "v",
+        "text": "v：希望；期望；信赖"
+      }
+    ]
   },
   {
     "chinese": "地平线",
     "english": "horizon",
-    "soundmark": "/həˈraɪzn/"
+    "soundmark": "/həˈraɪzn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：地平线；眼界；(天)视地平"
+      }
+    ]
   },
   {
     "chinese": "可怕的",
     "english": "horrible",
-    "soundmark": "/ˈhɒrəbl/"
+    "soundmark": "/ˈhɒrəbl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：可怕的；遭透的；极讨厌的"
+      }
+    ]
   },
   {
     "chinese": "马",
     "english": "horse",
-    "soundmark": "/hɔːrs/"
+    "soundmark": "/hɔːrs/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：马；骑兵；脚架"
+      },
+      {
+        "label": "vi",
+        "text": "vi：骑马；取笑"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使骑马；系马于"
+      }
+    ]
   },
   {
     "chinese": "医院",
     "english": "hospital",
-    "soundmark": "/ˈhɒspɪtl/"
+    "soundmark": "/ˈhɒspɪtl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：医院"
+      }
+    ]
   },
   {
     "chinese": "住院",
     "english": "hospitalise",
-    "soundmark": "/ˈhɒspɪtəlaɪz/"
+    "soundmark": "/ˈhɒspɪtəlaɪz/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：使住院；把...送进医院治疗"
+      }
+    ]
   },
   {
     "chinese": "主人",
     "english": "host",
-    "soundmark": "/hoʊst/"
+    "soundmark": "/hoʊst/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：主人；旅馆老板；节目主持人"
+      },
+      {
+        "label": "vt",
+        "text": "vt：当主人招待；作...节目主持人"
+      }
+    ]
   },
   {
     "chinese": "敌对的",
     "english": "hostile",
-    "soundmark": "/ˈhɒstaɪl/"
+    "soundmark": "/ˈhɒstaɪl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：敌人的；怀敌意的；敌对的"
+      },
+      {
+        "label": "n",
+        "text": "n：敌对分子"
+      }
+    ]
   },
   {
     "chinese": "热的",
     "english": "hot",
-    "soundmark": "/hɒt/"
+    "soundmark": "/hɒt/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：热的；热心的；辣的；热情的；激动的；猛烈的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：热；紧迫地"
+      }
+    ]
   },
   {
     "chinese": "酒店",
     "english": "hotel",
-    "soundmark": "/hoʊˈtel/"
+    "soundmark": "/hoʊˈtel/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：旅馆；客栈"
+      }
+    ]
   },
   {
     "chinese": "小时",
     "english": "hour",
-    "soundmark": "/ˈaʊə(r)/"
+    "soundmark": "/ˈaʊə(r)/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：小时；钟头；时间；点钟；课时"
+      }
+    ]
   },
   {
     "chinese": "房子",
     "english": "house",
-    "soundmark": "/haʊs/"
+    "soundmark": "/haʊs/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：房子；住宅；机构；议院；家族；家庭"
+      },
+      {
+        "label": "vt",
+        "text": "vt：给...房子住；收藏"
+      },
+      {
+        "label": "vi",
+        "text": "vi：住；躲藏"
+      }
+    ]
   },
   {
     "chinese": "家庭",
     "english": "household",
-    "soundmark": "/ˈhaʊshəʊld/"
+    "soundmark": "/ˈhaʊshəʊld/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：一家人；家庭；家族；王室"
+      },
+      {
+        "label": "adj",
+        "text": "adj：家庭的；家常的；王室的"
+      }
+    ]
   },
   {
     "chinese": "家务",
     "english": "housework",
-    "soundmark": "/ˈhaʊswɜːrk/"
+    "soundmark": "/ˈhaʊswɜːrk/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：家事；家务"
+      }
+    ]
   },
   {
     "chinese": "住房",
     "english": "housing",
-    "soundmark": "/ˈhaʊzɪŋ/"
+    "soundmark": "/ˈhaʊzɪŋ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：遮盖；住房供给；居留(处)；房屋；装饰"
+      }
+    ]
   },
   {
     "chinese": "如何",
     "english": "how",
-    "soundmark": "/haʊ/"
+    "soundmark": "/haʊ/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：如何；怎样；多少；多么"
+      },
+      {
+        "label": "n",
+        "text": "n：方式"
+      }
+    ]
   },
   {
     "chinese": "然而",
     "english": "however",
-    "soundmark": "/haʊˈɛvər/"
+    "soundmark": "/haʊˈɛvər/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：然而；无论如何；究竟怎样"
+      },
+      {
+        "label": "conj",
+        "text": "conj：然而；可是"
+      }
+    ]
   },
   {
     "chinese": "拥抱",
     "english": "hug",
-    "soundmark": "/hʌɡ/"
+    "soundmark": "/hʌɡ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：紧抱；拥抱"
+      },
+      {
+        "label": "vt",
+        "text": "vt：紧抱；坚持；使沾沾自喜"
+      }
+    ]
   },
   {
     "chinese": "巨大的",
     "english": "huge",
-    "soundmark": "/hjuːdʒ/"
+    "soundmark": "/hjuːdʒ/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：极大的；巨大的；无限的"
+      }
+    ]
   },
   {
     "chinese": "人类",
     "english": "human",
-    "soundmark": "/ˈhjuːmən/"
+    "soundmark": "/ˈhjuːmən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：人；人类"
+      },
+      {
+        "label": "adj",
+        "text": "adj：人类的；似人类的；人性的；有同情心的"
+      }
+    ]
   },
   {
     "chinese": "谦逊的",
     "english": "humble",
-    "soundmark": "/ˈhʌmbl/"
+    "soundmark": "/ˈhʌmbl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：低下的；谦逊的；粗陋的"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使...卑下；降低...地位；贬抑"
+      }
+    ]
   },
   {
     "chinese": "幽默",
     "english": "humour",
-    "soundmark": "/ˈhjuːmər/"
+    "soundmark": "/ˈhjuːmər/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：幽默；诙谐；情绪；体液"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使满足；迁就"
+      }
+    ]
   },
   {
     "chinese": "幽默的",
     "english": "humorous",
-    "soundmark": "/ˈhjuːmərəs/"
+    "soundmark": "/ˈhjuːmərəs/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：富幽默感的；滑稽的；诙谐的"
+      }
+    ]
   },
   {
     "chinese": "饥饿",
     "english": "hunger",
-    "soundmark": "/ˈhʌŋɡər/"
+    "soundmark": "/ˈhʌŋɡər/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：饥饿；渴望；饥荒"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使挨饿"
+      },
+      {
+        "label": "vi",
+        "text": "vi：挨饿；渴望"
+      }
+    ]
   },
   {
     "chinese": "打猎",
     "english": "hunt",
-    "soundmark": "/hʌnt/"
+    "soundmark": "/hʌnt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：狩猎；追捕；搜寻；猎区"
+      },
+      {
+        "label": "vt",
+        "text": "vt：狩猎；打猎；搜索"
+      },
+      {
+        "label": "vi",
+        "text": "vi：打猎；猎食；搜寻"
+      }
+    ]
   },
   {
     "chinese": "匆忙",
     "english": "hurry",
-    "soundmark": "/ˈhʌri/"
+    "soundmark": "/ˈhʌri/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：匆忙；急忙；急促"
+      },
+      {
+        "label": "vt",
+        "text": "vt：急派；催促"
+      },
+      {
+        "label": "vi",
+        "text": "vi：匆忙；赶快"
+      }
+    ]
   },
   {
     "chinese": "伤害",
     "english": "hurt",
-    "soundmark": "/hɜːrt/"
+    "soundmark": "/hɜːrt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：伤害；创伤；损害"
+      },
+      {
+        "label": "v",
+        "text": "v：伤害；(使)伤心；危害；刺痛"
+      }
+    ]
   },
   {
     "chinese": "氢",
     "english": "hydrogen",
-    "soundmark": "/ˈhaɪdrədʒən/"
+    "soundmark": "/ˈhaɪdrədʒən/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：氢"
+      }
+    ]
   },
   {
     "chinese": "冰",
     "english": "ice",
-    "soundmark": "/aɪs/"
+    "soundmark": "/aɪs/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：冰；冰淇淋；糖衣；冷若冰霜；矜持；贿赂"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使结冰；冰镇；覆以糖衣"
+      },
+      {
+        "label": "vi",
+        "text": "vi：结冰"
+      }
+    ]
   },
   {
     "chinese": "冰淇淋",
     "english": "ice-cream",
-    "soundmark": "/ˌaɪsˈkriːm/"
+    "soundmark": "/ˌaɪsˈkriːm/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：冰淇淋的；乳白色的"
+      }
+    ]
   },
   {
     "chinese": "身份证",
     "english": "ID",
-    "soundmark": "/ˌaɪˈdiː/"
+    "soundmark": "/ˌaɪˈdiː/",
+    "grammar": [
+      {
+        "label": "abbr",
+        "text": "abbr：身份证；身份（identification）"
+      }
+    ]
   },
   {
     "chinese": "想法",
     "english": "idea",
-    "soundmark": "/aɪˈdɪə/"
+    "soundmark": "/aɪˈdɪə/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：主意；办法；理想；思想；概念；意见"
+      }
+    ]
   },
   {
     "chinese": "理想的",
     "english": "ideal",
-    "soundmark": "/aɪˈdɪːəl/"
+    "soundmark": "/aɪˈdɪːəl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：理想；典范；观念；思想；最后目标"
+      },
+      {
+        "label": "adj",
+        "text": "adj：理想的；完美的；空想的；观念的；唯心论的"
+      }
+    ]
   },
   {
     "chinese": "相同的",
     "english": "identical",
-    "soundmark": "/aɪˈdentɪkl/"
+    "soundmark": "/aɪˈdentɪkl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：同一的；恒等的；完全相同的"
+      }
+    ]
   },
   {
     "chinese": "识别",
     "english": "identify",
-    "soundmark": "/aɪˈdentɪfaɪ/"
+    "soundmark": "/aɪˈdentɪfaɪ/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：识别；认为...等同于；确定；使参与"
+      },
+      {
+        "label": "vi",
+        "text": "vi：一致；认同"
+      }
+    ]
   },
   {
     "chinese": "身份",
     "english": "identity",
-    "soundmark": "/aɪˈdentəti/"
+    "soundmark": "/aɪˈdentəti/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：身份；相同；一致；特性；恒等式"
+      }
+    ]
   },
   {
     "chinese": "习语",
     "english": "idiom",
-    "soundmark": "/ˈɪdiəm/"
+    "soundmark": "/ˈɪdiəm/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：习语；成语；惯用语法；方言"
+      }
+    ]
   },
   {
     "chinese": "如果",
     "english": "if",
-    "soundmark": "/ɪf/"
+    "soundmark": "/ɪf/",
+    "grammar": [
+      {
+        "label": "conj",
+        "text": "conj：如果；是否；无论何时；假设；即使"
+      },
+      {
+        "label": "n",
+        "text": "n：条件"
+      }
+    ]
   },
   {
     "chinese": "无知",
     "english": "ignorance",
-    "soundmark": "/ˈɪɡnərəns/"
+    "soundmark": "/ˈɪɡnərəns/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：无知；愚味"
+      }
+    ]
   },
   {
     "chinese": "无知的",
     "english": "ignorant",
-    "soundmark": "/ˈɪɡnərənt/"
+    "soundmark": "/ˈɪɡnərənt/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：无知识的；不知道的；由无知产生的"
+      }
+    ]
   },
   {
     "chinese": "忽视",
     "english": "ignore",
-    "soundmark": "/ɪɡˈnɔːr/"
+    "soundmark": "/ɪɡˈnɔːr/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：不理睬；忽视；驳回；忽略"
+      }
+    ]
   },
   {
     "chinese": "生病的",
     "english": "ill",
-    "soundmark": "/ɪl/"
+    "soundmark": "/ɪl/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：疾病；坏事；罪恶；灾难"
+      },
+      {
+        "label": "adj",
+        "text": "adj：生病的；邪恶的；不吉利的；敌意的；不良的；不顺利的"
+      },
+      {
+        "label": "adv",
+        "text": "adv：有害地；不幸地；几乎不"
+      }
+    ]
   },
   {
     "chinese": "非法的",
     "english": "illegal",
-    "soundmark": "/ɪˈliːɡl/"
+    "soundmark": "/ɪˈliːɡl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：违法的；不合规定的"
+      }
+    ]
   },
   {
     "chinese": "疾病",
     "english": "illness",
-    "soundmark": "/ˈɪlnəs/"
+    "soundmark": "/ˈɪlnəs/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：疾病；恶意"
+      }
+    ]
   },
   {
     "chinese": "说明",
     "english": "illustrate",
-    "soundmark": "/ˈɪləstreɪt/"
+    "soundmark": "/ˈɪləstreɪt/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：举例说明；作图解；阐明"
+      },
+      {
+        "label": "vi",
+        "text": "vi：举例说明"
+      }
+    ]
   },
   {
     "chinese": "想象",
     "english": "imagine",
-    "soundmark": "/ɪˈmædʒɪn/"
+    "soundmark": "/ɪˈmædʒɪn/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：想像；设想；猜测"
+      },
+      {
+        "label": "vi",
+        "text": "vi：想像起来"
+      }
+    ]
   },
   {
     "chinese": "立即",
     "english": "immediately",
-    "soundmark": "/ɪˈmiːdiətli/"
+    "soundmark": "/ɪˈmiːdiətli/",
+    "grammar": [
+      {
+        "label": "adv",
+        "text": "adv：直接地；立刻；立即"
+      }
+    ]
   },
   {
     "chinese": "影响",
     "english": "impact",
-    "soundmark": "/ˈɪmpækt/"
+    "soundmark": "/ˈɪmpækt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：冲击；冲突；影响；效果"
+      },
+      {
+        "label": "vt",
+        "text": "vt：挤入；撞击；压紧；对...发生影响"
+      }
+    ]
   },
   {
     "chinese": "暗示",
     "english": "imply",
-    "soundmark": "/ɪmˈplaɪ/"
+    "soundmark": "/ɪmˈplaɪ/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：暗示；意味"
+      }
+    ]
   },
   {
     "chinese": "进口",
     "english": "import",
-    "soundmark": "/ˈɪmpɔːrt/"
+    "soundmark": "/ˈɪmpɔːrt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：进口货；进口；输入；含义；重要性"
+      },
+      {
+        "label": "vt",
+        "text": "vt：输入；引入；进口；含...的意思；重要"
+      },
+      {
+        "label": "vi",
+        "text": "vi：有关系"
+      }
+    ]
   },
   {
     "chinese": "重要的",
     "english": "important",
-    "soundmark": "/ɪmˈpɔːtnt/"
+    "soundmark": "/ɪmˈpɔːtnt/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：重要的；有地位的；大量的；显要的；自负的"
+      }
+    ]
   },
   {
     "chinese": "不可能的",
     "english": "impossible",
-    "soundmark": "/ɪmˈpɒsəbl/"
+    "soundmark": "/ɪmˈpɒsəbl/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：不可能的；难以置信的；令人无法忍受的"
+      }
+    ]
   },
   {
     "chinese": "给…深刻印象",
     "english": "impress",
-    "soundmark": "/ɪmˈpres/"
+    "soundmark": "/ɪmˈpres/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：印象；特征；印记"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使有印象；印；铭刻；传送；影响；强征"
+      },
+      {
+        "label": "vi",
+        "text": "vi：给人印象"
+      }
+    ]
   },
   {
     "chinese": "印象",
     "english": "impression",
-    "soundmark": "/ɪmˈpreʃn/"
+    "soundmark": "/ɪmˈpreʃn/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：印象；意念；盖印；印记；印数；底色"
+      }
+    ]
   },
   {
     "chinese": "印象派",
     "english": "impressionist",
-    "soundmark": "/ɪmˈpreʃənɪst/"
+    "soundmark": "/ɪmˈpreʃənɪst/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：印象主义者；印象派作家"
+      }
+    ]
   },
   {
     "chinese": "令人印象深刻的",
     "english": "impressive",
-    "soundmark": "/ɪmˈpresɪv/"
+    "soundmark": "/ɪmˈpresɪv/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：给人深刻印象的；威严的"
+      }
+    ]
   },
   {
     "chinese": "改善",
     "english": "improve",
-    "soundmark": "/ɪmˈpruːv/"
+    "soundmark": "/ɪmˈpruːv/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：改良；提高...的价值；改善；利用"
+      },
+      {
+        "label": "vi",
+        "text": "vi：变得更好；增加"
+      }
+    ]
   },
   {
     "chinese": "不充分的",
     "english": "inadequate",
-    "soundmark": "/ɪnˈædɪkwət/"
+    "soundmark": "/ɪnˈædɪkwət/",
+    "grammar": [
+      {
+        "label": "adj",
+        "text": "adj：不充分的；不适当的"
+      }
+    ]
   },
   {
     "chinese": "在...里",
     "english": "in",
-    "soundmark": "/ɪn/"
+    "soundmark": "/ɪn/",
+    "grammar": [
+      {
+        "label": "prep",
+        "text": "prep：在...期间；在...之内；处于...之中；从事于；按照；穿着"
+      },
+      {
+        "label": "adv",
+        "text": "adv：进入；朝里；在里面；在屋里"
+      },
+      {
+        "label": "adj",
+        "text": "adj：在里面的；在朝的"
+      },
+      {
+        "label": "n",
+        "text": "n：执政者；交情"
+      }
+    ]
   },
   {
     "chinese": "英寸",
     "english": "inch",
-    "soundmark": "/ɪntʃ/"
+    "soundmark": "/ɪntʃ/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：英寸；身高；小岛"
+      },
+      {
+        "label": "vi",
+        "text": "vi：慢慢前进；慢慢移动"
+      },
+      {
+        "label": "vt",
+        "text": "vt：使缓慢地移动"
+      }
+    ]
   },
   {
     "chinese": "事件",
     "english": "incident",
-    "soundmark": "/ˈɪnsɪdənt/"
+    "soundmark": "/ˈɪnsɪdənt/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：事件；事变；小事"
+      },
+      {
+        "label": "adj",
+        "text": "adj：附带的；易于发生的；外来的；入射的"
+      }
+    ]
   },
   {
     "chinese": "包括",
     "english": "include",
-    "soundmark": "/ɪnˈkluːd/"
+    "soundmark": "/ɪnˈkluːd/",
+    "grammar": [
+      {
+        "label": "vt",
+        "text": "vt：包括；把...算入；包住"
+      }
+    ]
   },
   {
     "chinese": "收入",
     "english": "income",
-    "soundmark": "/ˈɪnkʌm/"
+    "soundmark": "/ˈɪnkʌm/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：收入；收益；流入"
+      }
+    ]
   },
   {
     "chinese": "增加",
     "english": "increase",
-    "soundmark": "/ɪnˈkriːs/"
+    "soundmark": "/ɪnˈkriːs/",
+    "grammar": [
+      {
+        "label": "n",
+        "text": "n：增加；增进；利益"
+      },
+      {
+        "label": "vt",
+        "text": "vt：增加；加大"
+      },
+      {
+        "label": "vi",
+        "text": "vi：增加；繁殖"
+      }
+    ]
   }
 ]

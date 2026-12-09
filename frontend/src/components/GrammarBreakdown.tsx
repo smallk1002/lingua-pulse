@@ -79,13 +79,7 @@ interface GrammarBreakdownProps {
   english: string;
   soundmark?: string | null;
   chinese: string;
-  grammar?: Array<{
-    tag?: string;
-    text?: string;
-    role?: string;
-    phonetic?: string;
-    chinese?: string;
-  }> | null;
+  grammar?: unknown;
 }
 
 /** 从 soundmark 字符串中提取各单词音标 */
@@ -98,12 +92,21 @@ function extractPerWordSoundmarks(soundmark: string, wordCount: number): string[
   return parts.length === wordCount ? parts : [];
 }
 
-/** 从 label text 中提取中文释义，如 "名词：教育" → "教育" */
+/** 从 label text 中提取中文释义，如 "名词：教育" → "教育"、"adv：突然地" → "突然地" */
 function extractChineseFromLabel(text?: string): string | undefined {
   if (!text) return undefined;
   // 匹配 "名词：教育"、"不可数名词：知识"、"adj.: academic" 等
   const match = text.match(/[：:]\s*(.+)/);
-  return match ? match[1] : undefined;
+  if (match) return match[1];
+  // 无冒号时：去掉词性前缀，剩余部分即释义
+  const stripped = text.replace(/^[A-Za-z.]+[.．]?\s*/, "").trim();
+  return stripped || text;
+}
+
+/** 去掉 text 中重复的词性前缀，如 "adv：突然地" → "突然地" */
+function stripLabelPrefix(text: string): string {
+  const stripped = text.replace(/^\s*[A-Za-z.]+[.．]?\s*[：:]\s*/, "").trim();
+  return stripped || text;
 }
 
 /** 检测 grammar 是否为 CET-4 的 label 格式 */
@@ -115,40 +118,60 @@ function isLabelFormat(g: unknown): g is { label?: string; text?: string } {
 
 interface ParsedGrammar {
   items: WordAnalysis[];
-  /** CET-4 label 格式时的语法描述 */
-  grammarNote?: string;
+  /** CET-4 label 格式的语法词条 */
+  labelEntries?: Array<{ label?: string; text?: string }>;
+  /** 考点提示 */
+  tip?: string;
+  /** 长句成分拆解 */
+  structure?: string;
 }
 
 /** 解析 grammar 数据为逐词分析数组 */
-function parseGrammar(
-  english: string,
-  grammar?: Array<{ tag?: string; text?: string; role?: string; phonetic?: string; chinese?: string; label?: string }> | null
-): ParsedGrammar {
-  if (grammar && Array.isArray(grammar) && grammar.length > 0) {
+function parseGrammar(english: string, grammar: unknown): ParsedGrammar {
+  const words = english.split(/\s+/).filter(Boolean);
+
+  // 对象格式：{ "tip": "考点提示", "structure": "成分拆解" }
+  if (grammar && !Array.isArray(grammar) && typeof grammar === "object") {
+    const obj = grammar as Record<string, unknown>;
+    return {
+      items: words.map((w) => ({ text: w })),
+      tip: typeof obj.tip === "string" ? obj.tip : undefined,
+      structure: typeof obj.structure === "string" ? obj.structure : undefined,
+    };
+  }
+
+  if (Array.isArray(grammar) && grammar.length > 0) {
     const first = grammar[0];
 
-    // CET-4 label 格式：{ label: "n.", text: "名词：教育" }
+    // CET-4 label 格式：{ label: "n", text: "n：教育；培养" }
     if (isLabelFormat(first)) {
-      const words = english.split(/\s+/).filter(Boolean);
-      const grammarNote = grammar
-        .map((g) => `${g.label || ""}: ${g.text || ""}`)
-        .join(" | ");
-
-      // 单词语义：提取中文释义，显示在词卡下方
+      // 单词语义：提取中文释义（去重后），显示在词卡下方
       if (words.length === 1) {
-        const allChinese = grammar
-          .map((g) => extractChineseFromLabel(g.text))
-          .filter(Boolean);
-        const singleChinese = allChinese.length > 0 ? allChinese.join("; ") : undefined;
+        const senses = new Set<string>();
+        for (const g of grammar) {
+          const c = extractChineseFromLabel(g.text);
+          if (!c) continue;
+          for (const part of c.split(/[；;]/)) {
+            const p = part.trim();
+            if (p) senses.add(p);
+          }
+        }
+        const singleChinese = senses.size > 0 ? [...senses].join("；") : undefined;
+        const allLabels = grammar
+          .map((g) => (g.label || "").trim())
+          .filter(Boolean)
+          .join(" / ");
         return {
-          items: words.map((w) => ({ text: w, tag: grammar[0]?.label, chinese: singleChinese })),
-          grammarNote,
+          items: words.map((w) => ({ text: w, tag: allLabels || undefined, chinese: singleChinese })),
+          labelEntries: grammar,
+          tip: undefined,
+          structure: undefined,
         };
       }
 
       return {
         items: words.map((w) => ({ text: w })),
-        grammarNote,
+        labelEntries: grammar,
       };
     }
 
@@ -163,13 +186,12 @@ function parseGrammar(
       })),
     };
   }
-  const words = english.split(/\s+/);
   return { items: words.map((w) => ({ text: w })) };
 }
 
 export function GrammarBreakdown({ english, soundmark, chinese, grammar }: GrammarBreakdownProps) {
   const words = english.split(/\s+/).filter(Boolean);
-  const { items: analyses, grammarNote } = parseGrammar(english, grammar);
+  const { items: analyses, labelEntries, tip, structure } = parseGrammar(english, grammar);
   const perWordSoundmarks = soundmark ? extractPerWordSoundmarks(soundmark, words.length) : [];
 
   // 合并：grammar 数据优先，soundmark 回退
@@ -188,13 +210,46 @@ export function GrammarBreakdown({ english, soundmark, chinese, grammar }: Gramm
 
   return (
     <div className="mt-4 space-y-4">
-      {/* CET-4 label 格式的语法描述 */}
-      {grammarNote && (
-        <div className="text-center">
-          <span className="inline-block text-xs font-medium text-gray-500 dark:text-gray-400
-                          bg-gray-100 dark:bg-gray-800 rounded-full px-3 py-1">
-            {grammarNote}
-          </span>
+      {/* 考点提示 */}
+      {tip && (
+        <div className="rounded-xl border border-amber-200 dark:border-amber-800 bg-amber-50 dark:bg-amber-950/30 px-4 py-3">
+          <p className="text-xs font-semibold text-amber-600 dark:text-amber-400 mb-1 tracking-wide">
+            考点提示
+          </p>
+          <p className="text-sm text-amber-800 dark:text-amber-200 leading-relaxed">
+            {tip}
+          </p>
+        </div>
+      )}
+
+      {/* 长句成分拆解 */}
+      {structure && (
+        <div className="rounded-xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-900 px-4 py-3">
+          <p className="text-xs font-semibold text-gray-500 dark:text-gray-400 mb-1 tracking-wide">
+            成分拆解
+          </p>
+          <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
+            {structure}
+          </p>
+        </div>
+      )}
+
+      {/* CET-4 label 格式的语法词条 */}
+      {labelEntries && labelEntries.length > 0 && (
+        <div className="flex flex-wrap items-center justify-center gap-2">
+          {labelEntries.map((g, i) => (
+            <span
+              key={i}
+              className="inline-flex items-baseline gap-1.5 text-xs bg-gray-100 dark:bg-gray-800 rounded-full px-3 py-1"
+            >
+              {g.label && (
+                <span className="font-semibold text-fuchsia-500">{g.label}</span>
+              )}
+              <span className="text-gray-600 dark:text-gray-300">
+                {stripLabelPrefix(g.text || "")}
+              </span>
+            </span>
+          ))}
         </div>
       )}
 

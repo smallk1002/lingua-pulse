@@ -14,6 +14,7 @@ import type {
   Course,
 } from "@/lib/types";
 import { saveProgress, checkAnswer, submitReview } from "@/lib/api";
+import { isWordMatch, normalizeForMatch } from "@/lib/answerMatch";
 
 interface GameState {
   // 游戏配置
@@ -271,7 +272,10 @@ export const useGameStore = create<GameState>((set, get) => ({
 
   // ---- 单词输入 ----
   buildWordSlots: (sentence: string) => {
-    const words = sentence.split(" ");
+    // 过滤纯标点 token（如对话中的 —），它们无法用键盘输入
+    const words = sentence
+      .split(" ")
+      .filter((w) => normalizeForMatch(w) !== "");
     const slots: WordSlot[] = words.map((word, i) => ({
       id: i,
       target: word,
@@ -326,10 +330,9 @@ export const useGameStore = create<GameState>((set, get) => ({
       // 检查每个单词是否正确
       const newSlots = wordSlots.map((slot) => ({
         ...slot,
-        status:
-          slot.userInput.toLowerCase().trim() === slot.target.toLowerCase()
-            ? ("correct" as const)
-            : ("incorrect" as const),
+        status: isWordMatch(slot.userInput, slot.target)
+          ? ("correct" as const)
+          : ("incorrect" as const),
       }));
 
       const hasError = newSlots.some((s) => s.status === "incorrect");
@@ -383,9 +386,8 @@ export const useGameStore = create<GameState>((set, get) => ({
     } else if (phase === "fix") {
       // Fix 阶段再次提交
       const { fixSlots, wordSlots } = get();
-      const allCorrect = fixSlots.every(
-        (slot) =>
-          slot.userInput.toLowerCase().trim() === slot.target.toLowerCase()
+      const allCorrect = fixSlots.every((slot) =>
+        isWordMatch(slot.userInput, slot.target)
       );
 
       // 更新主 wordSlots 中的 fix 槽位
@@ -395,11 +397,9 @@ export const useGameStore = create<GameState>((set, get) => ({
           return {
             ...s,
             userInput: fixSlot.userInput,
-            status:
-              fixSlot.userInput.toLowerCase().trim() ===
-              fixSlot.target.toLowerCase()
-                ? ("correct" as const)
-                : ("incorrect" as const),
+            status: isWordMatch(fixSlot.userInput, fixSlot.target)
+              ? ("correct" as const)
+              : ("incorrect" as const),
           };
         }
         return s;
@@ -425,8 +425,7 @@ export const useGameStore = create<GameState>((set, get) => ({
       } else {
         // 还是有问题，保持在 fix 模式
         const stillWrong = fixSlots.filter(
-          (slot) =>
-            slot.userInput.toLowerCase().trim() !== slot.target.toLowerCase()
+          (slot) => !isWordMatch(slot.userInput, slot.target)
         );
         set({
           wordSlots: updatedSlots,
