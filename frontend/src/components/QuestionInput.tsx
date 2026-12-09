@@ -103,45 +103,43 @@ export function QuestionInput() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 10, scale: 0.95 }}
               transition={{ type: "spring", stiffness: 350, damping: 25 }}
-              className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 z-20
+              className="absolute top-full left-1/2 -translate-x-1/2 mt-3 z-20
+                         w-max min-w-[200px] max-w-[min(92vw,42rem)] max-h-[38vh] overflow-y-auto
                          bg-white dark:bg-gray-800 rounded-2xl shadow-2xl border border-fuchsia-200 dark:border-fuchsia-800
-                         px-6 py-4 min-w-[200px] max-w-lg"
+                         px-6 py-4"
             >
               {/* 小三角箭头 */}
-              <div className="absolute top-full left-1/2 -translate-x-1/2 w-0 h-0
-                              border-l-8 border-r-8 border-t-8
+              <div className="absolute bottom-full left-1/2 -translate-x-1/2 w-0 h-0
+                              border-l-8 border-r-8 border-b-8
                               border-l-transparent border-r-transparent
-                              border-t-white dark:border-t-gray-800" />
-              <div className="absolute top-full left-1/2 -translate-x-1/2 -mt-px w-0 h-0
-                              border-l-[9px] border-r-[9px] border-t-[9px]
+                              border-b-white dark:border-b-gray-800" />
+              <div className="absolute bottom-full left-1/2 -translate-x-1/2 -mb-px w-0 h-0
+                              border-l-[9px] border-r-[9px] border-b-[9px]
                               border-l-transparent border-r-transparent
-                              border-t-fuchsia-200 dark:border-t-fuchsia-800" />
+                              border-b-fuchsia-200 dark:border-b-fuchsia-800" />
 
-              <div className="flex items-start justify-between gap-3">
-                <div>
-                  <p className="text-xs font-medium text-fuchsia-500 mb-1.5 uppercase tracking-wide">
-                    答案提示
-                  </p>
-                  <p className="text-lg font-bold text-gray-800 dark:text-gray-100">
-                    {statement.english}
-                  </p>
-                  {statement.soundmark && (
-                    <p className="text-sm text-gray-400 font-mono mt-1">
-                      {statement.soundmark}
-                    </p>
-                  )}
-                </div>
-                <button
-                  onClick={() => useGameStore.getState().toggleShowAnswer()}
-                  className="shrink-0 p-1 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700
-                             text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors"
-                >
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                    <line x1="18" y1="6" x2="6" y2="18" />
-                    <line x1="6" y1="6" x2="18" y2="18" />
-                  </svg>
-                </button>
-              </div>
+              <button
+                onClick={() => useGameStore.getState().toggleShowAnswer()}
+                className="absolute top-3 right-3 p-1 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700
+                           text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="18" y1="6" x2="6" y2="18" />
+                  <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+              </button>
+
+              <p className="text-xs font-medium text-fuchsia-500 mb-1.5 pr-6 uppercase tracking-wide">
+                答案提示
+              </p>
+              <p className="text-lg font-bold text-gray-800 dark:text-gray-100 leading-snug break-words">
+                {statement.english}
+              </p>
+              {statement.soundmark && (
+                <p className="text-sm text-gray-400 font-mono mt-1.5 leading-relaxed break-words">
+                  {statement.soundmark}
+                </p>
+              )}
             </motion.div>
           )}
         </AnimatePresence>
